@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ryanwei0815.github.io/sitemap.xml

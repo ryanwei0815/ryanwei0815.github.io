@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="canonical" href="https://ryanwei0815.github.io/noslop/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ryan&#x27;s Studio">
+<meta property="og:title" content="noslop: one switch, no slop">
+<meta property="og:description" content="A Claude skill that makes AI-generated app UI look designed. Drag or press the switch to compare real output.">
+<meta property="og:url" content="https://ryanwei0815.github.io/noslop/">
+<meta property="og:image" content="https://ryanwei0815.github.io/noslop/shots/4-after.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>noslop</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="noslop is a Claude skill that keeps AI-generated app UI from looking AI-generated.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an instrument panel. Hero = a live before/after of real agent output with a drag handle and a one-click sweep. Solid surfaces, one lime accent, color only where it marks something. */
+:root{
+  --bg:#0B0B0D; --surface:#1C1C1E; --raised:#2C2C2E; --line:rgba(255,255,255,.08);
+  --fg:#F5F5F7; --fg2:#8E8E93; --fg3:#5C5C63;
+  --accent:#C6F432; --red:#FF453A; --green:#30D158; --amber:#FF9F0A;
+  --font:"Geist", -apple-system, system-ui, "Segoe UI", sans-serif;
+  --mono:"Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(20px, env(safe-area-inset-left, 0px));padding-right:max(20px, env(safe-area-inset-right, 0px))}
+h1,h2,h3{margin:0;font-weight:500;letter-spacing:-0.025em;text-wrap:balance}
+p{margin:0}
+.eyebrow{font:500 12px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--fg2)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.num{font-variant-numeric:tabular-nums}
+
+/* nav */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:rgba(11,11,13,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:28px;height:60px}
+.mark{font-weight:600;font-size:19px;letter-spacing:-0.04em;text-decoration:none;display:flex;align-items:center;gap:8px}
+.mark i{width:8px;height:8px;border-radius:2px;background:var(--accent)}
+.nav-links{display:flex;gap:22px;margin-left:auto;font-size:14px;color:var(--fg2)}
+.nav-links a{text-decoration:none}
+.nav-links a:hover{color:var(--fg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:46px;padding:0 22px;border-radius:999px;font:500 15px/1 var(--font);text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
+.btn-primary{background:var(--fg);color:var(--bg)}
+.btn-primary:hover{background:#fff}
+.btn-ghost{background:transparent;color:var(--fg);box-shadow:inset 0 0 0 1px var(--line)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 1px var(--fg3)}
+.btn-sm{height:36px;padding:0 16px;font-size:14px}
+@media (max-width:760px){.nav-links{display:none}.nav .btn-sm{margin-left:auto}}
+
+/* hero */
+.hero{padding-block:64px 56px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center}
+.hero h1{font-size:clamp(42px,6.2vw,72px);line-height:1;font-weight:500;letter-spacing:-.04em}
+.hero h1 span{color:var(--fg2)}
+.lede{margin-top:22px;font-size:18px;color:var(--fg2);max-width:30em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.fine{margin-top:16px;font:13px var(--mono);color:var(--fg3)}
+@media (max-width:920px){.hero-grid{grid-template-columns:minmax(0,1fr)}.hero{padding-block:40px 32px}}
+
+/* compare console */
+.console{background:var(--surface);border-radius:28px;padding:20px;display:flex;flex-direction:column;gap:16px;box-shadow:inset 0 1px 0 rgba(255,255,255,.05)}
+.prompt{display:flex;gap:10px;align-items:baseline;font-size:14px;color:var(--fg2);min-height:44px}
+.prompt b{font:500 11px/1 var(--mono);letter-spacing:.08em;color:var(--fg3);flex:none;padding-top:3px}
+.prompt q{color:var(--fg);quotes:"\201C" "\201D"}
+.tabs{display:flex;gap:4px;background:var(--bg);border-radius:999px;padding:4px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;height:32px;padding:0 12px;border:0;border-radius:999px;background:transparent;color:var(--fg2);font:500 13px var(--font);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--raised);color:var(--fg)}
+.stage{display:flex;justify-content:center}
+.cmpwrap{width:min(100%,300px);display:flex;flex-direction:column;gap:10px}
+.sides{display:flex;justify-content:space-between}
+.cmp{position:relative;width:100%;aspect-ratio:402/874;border-radius:34px;overflow:hidden;background:#000;
+  box-shadow:0 0 0 1px var(--line),0 30px 60px -24px rgba(0,0,0,.8);touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:ew-resize}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.cmp .after{clip-path:inset(0 0 0 var(--x,50%))}
+.chip{font:500 10px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:6px 8px;border-radius:6px;
+  background:var(--raised);color:var(--fg);transition:opacity .2s}
+.chip.r{color:var(--bg);background:var(--accent)}
+.handle{position:absolute;top:0;bottom:0;left:var(--x,50%);width:0;z-index:4}
+.handle::before{content:"";position:absolute;top:0;bottom:0;left:-1px;width:2px;background:var(--fg)}
+.cmp.scanning .handle::before{background:var(--accent);box-shadow:0 0 18px 4px rgba(198,244,50,.55),0 0 2px rgba(198,244,50,1)}
+.grip{position:absolute;top:50%;left:0;transform:translate(-50%,-50%);width:36px;height:56px;border-radius:12px;background:var(--fg);
+  display:flex;align-items:center;justify-content:center;gap:4px;box-shadow:0 4px 14px rgba(0,0,0,.4);cursor:ew-resize;border:0;padding:0}
+.grip i{width:2px;height:20px;border-radius:1px;background:#9A9AA0}
+.grip::after{content:"";position:absolute;bottom:-1px;left:50%;transform:translateX(-50%);width:14px;height:3px;border-radius:2px 2px 0 0;background:var(--accent)}
+.controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.readout{display:flex;gap:18px;font:500 11px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--fg3)}
+.readout span{display:flex;flex-direction:column;gap:3px}
+.readout b{font-weight:500;color:var(--fg);letter-spacing:.02em;text-transform:none;font-family:var(--font);font-size:14px;display:flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block}
+.go{height:44px;padding:0 18px 0 14px;border-radius:999px;border:0;cursor:pointer;background:var(--raised);color:var(--fg);font:500 14px var(--font);
+  display:inline-flex;align-items:center;gap:10px;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
+.go:hover{background:#353538}
+.led{width:8px;height:8px;border-radius:50%;background:#3A3A3E;transition:background .2s, box-shadow .2s}
+.go.on .led{background:var(--accent);box-shadow:0 0 8px rgba(198,244,50,.8)}
+.note{font-size:13px;color:var(--fg3)}
+
+/* sections */
+section{padding-block:88px}
+.sec-head{display:grid;gap:14px;max-width:640px;margin-bottom:40px}
+.sec-head h2{font-size:clamp(30px,4vw,44px);line-height:1.08;font-weight:500;letter-spacing:-.03em}
+.sec-head p{color:var(--fg2);font-size:17px}
+hr.rule{border:0;border-top:1px solid var(--line);margin:0}
+
+/* all six */
+.pairs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.pair{background:var(--surface);border-radius:18px;padding:10px;border:0;cursor:pointer;color:var(--fg);text-align:left;display:flex;flex-direction:column;gap:10px;
+  box-shadow:inset 0 0 0 1px transparent;transition:box-shadow .15s}
+.pair:hover{box-shadow:inset 0 0 0 1px var(--fg3)}
+.pair[aria-current="true"]{box-shadow:inset 0 0 0 1px var(--fg)}
+.pair .ims{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.pair img{width:100%;aspect-ratio:402/874;object-fit:cover;border-radius:8px;display:block}
+.pair .cap{display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.pair .cap small{font:11px var(--mono);color:var(--fg3)}
+@media (max-width:980px){.pairs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:520px){.pairs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.stat{background:var(--surface);border-radius:22px;padding:22px 20px;display:flex;flex-direction:column;gap:6px}
+.stat .n{font-weight:500;font-size:52px;line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.stat .l{font-size:14px;color:var(--fg2)}
+.stat.fill{background:var(--accent);color:var(--bg)}
+.stat.fill .l{color:rgba(11,11,13,.7)}
+@media (max-width:820px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat.fill{grid-column:1/-1}}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.cell{background:var(--surface);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.cell h3{font-size:19px}
+.cell p{color:var(--fg2);font-size:15px}
+.cell .viz{margin-top:auto;padding-top:12px}
+.c-a{grid-column:span 4}.c-b{grid-column:span 2;grid-row:span 2}.c-c{grid-column:span 2}.c-d{grid-column:span 2}.c-e{grid-column:span 3}.c-f{grid-column:span 3}
+@media (max-width:900px){.c-a,.c-b,.c-c,.c-d,.c-e,.c-f{grid-column:span 6;grid-row:auto}}
+.bars{display:flex;align-items:flex-end;gap:5px;height:96px}
+.bars i{flex:1;max-width:14px;border-radius:2px 2px 1px 1px;background:rgba(245,245,247,.18)}
+.bars i.now{background:var(--accent)}
+.bars-l{display:flex;justify-content:space-between;font:12px var(--mono);color:var(--fg3);margin-top:8px;max-width:calc(24 * 19px)}
+.swatches{display:flex;flex-wrap:wrap;gap:10px}
+.swatches span{display:flex;flex-direction:column;gap:6px;font:11px var(--mono);color:var(--fg3);align-items:center}
+.swatches i{width:36px;height:36px;border-radius:10px;display:block}
+.swatches .pick i{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--fg)}
+.swatches .pick{color:var(--fg)}
+.spec{display:flex;align-items:baseline;gap:2px;font-weight:300;letter-spacing:-.04em;line-height:1}
+.spec .big{font-size:clamp(56px,8vw,88px)}
+.spec .unit{font-size:clamp(20px,3vw,30px);color:var(--fg2);font-weight:500;letter-spacing:0;margin-right:12px}
+.dial{display:flex;justify-content:center}
+.mini{display:grid;gap:8px;font-size:14px}
+.mini div{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:8px}
+.mini span{color:var(--fg2)}
+.mini b{font:500 13px var(--mono)}
+
+/* bans */
+.bans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;list-style:none;margin:0;padding:0;counter-reset:ban}
+.bans li{display:flex;gap:16px;align-items:baseline;padding:13px 0;border-top:1px solid var(--line);font-size:15px}
+.bans li::before{counter-increment:ban;content:counter(ban,decimal-leading-zero);font:12px var(--mono);color:var(--fg3);flex:none;width:22px}
+.bans li span{text-decoration:line-through;text-decoration-color:rgba(255,69,58,.75);text-decoration-thickness:1.5px}
+@media (max-width:760px){.bans{grid-template-columns:minmax(0,1fr)}}
+
+/* workflow */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0;counter-reset:st}
+.steps li{background:var(--surface);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.steps li::before{counter-increment:st;content:"Step " counter(st);font:12px var(--mono);color:var(--fg2);text-transform:uppercase;letter-spacing:.06em}
+.steps h3{font-size:17px}
+.steps p{font-size:14px;color:var(--fg2)}
+.steps li.gate{background:transparent;box-shadow:inset 0 0 0 1px var(--line)}
+@media (max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* table */
+.table-wrap{overflow-x:auto;border-radius:24px;background:var(--surface)}
+table{width:100%;border-collapse:collapse;min-width:520px;font-size:15px}
+th,td{text-align:left;padding:15px 24px;border-top:1px solid var(--line)}
+thead th{border-top:0;font:500 12px var(--mono);color:var(--fg2);text-transform:uppercase;letter-spacing:.06em}
+td:first-child{color:var(--fg2)}
+td:last-child{font-family:var(--mono);font-size:14px;white-space:nowrap}
+.frame-note{margin-top:14px;font:13px var(--mono);color:var(--fg3)}
+
+/* install */
+.install{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.inst{background:var(--surface);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.inst h3{font-size:18px}
+.inst ol{margin:0;padding-left:20px;color:var(--fg2);font-size:15px;display:grid;gap:6px}
+.inst ol b{color:var(--fg);font-weight:500}
+pre{margin:0;background:var(--bg);border-radius:14px;padding:16px 18px;overflow-x:auto;font:13px/1.7 var(--mono);color:#C7C7CC;box-shadow:inset 0 0 0 1px var(--line)}
+pre .c{color:var(--fg3)}
+.triggers{display:flex;flex-wrap:wrap;gap:8px}
+.triggers code{font:13px var(--mono);background:var(--surface);border-radius:8px;padding:6px 10px}
+@media (max-width:820px){.install{grid-template-columns:minmax(0,1fr)}}
+
+/* pricing */
+.price{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:var(--surface);border-radius:28px;overflow:hidden}
+.price .l{padding:44px;display:flex;flex-direction:column;gap:20px}
+.price .r{padding:44px;background:var(--raised);display:flex;flex-direction:column;gap:14px}
+.price .amt{display:flex;align-items:baseline;gap:4px;font-weight:300;letter-spacing:-.04em;line-height:1}
+.price .amt .cur{font-size:32px;color:var(--fg2);font-weight:500}
+.price .amt .big{font-size:96px}
+.price .amt .per{font:15px var(--mono);color:var(--fg2);letter-spacing:0;margin-left:10px}
+.price ul{list-style:none;margin:0;padding:0}
+.price li{padding:12px 0;border-top:1px solid var(--line);font-size:15px;display:flex;gap:12px}
+.price li:first-child{border-top:0}
+.price li::before{content:"";flex:none;width:6px;height:6px;border-radius:1px;background:var(--fg);margin-top:9px}
+@media (max-width:820px){.price{grid-template-columns:minmax(0,1fr)}.price .l,.price .r{padding:28px}.price .amt .big{font-size:76px}}
+
+/* faq */
+.faq{max-width:760px}
+details{border-top:1px solid var(--line);padding:20px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;font-size:17px;font-weight:500;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:300 22px/1 var(--font);color:var(--fg2);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:12px;color:var(--fg2);font-size:15px;max-width:62ch}
+
+.closing{padding-block:96px}
+.closing h2{font-size:clamp(34px,5vw,56px);font-weight:500;line-height:1.04;max-width:15em;letter-spacing:-.035em}
+footer{border-top:1px solid var(--line);padding-block:32px 40px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;font-size:13px;color:var(--fg3)}
+footer a{text-decoration:none}
+footer a:hover{color:var(--fg)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="noslop home"><i aria-hidden="true"></i>noslop</a>
+    <div class="nav-links">
+      <a href="#proof">All six</a>
+      <a href="#rules">Rules</a>
+      <a href="#budget">Density budget</a>
+      <a href="#install">Install</a>
+      <a href="#faq">FAQ</a>
+      <a href="../">Ryan&#x27;s Studio</a>
+    </div>
+    <a class="btn btn-primary btn-sm buy" href="https://ryansstudio.gumroad.com/l/xkoxzl" target="_blank" rel="noopener">Get noslop</a>
+  </div>
+</nav>
+
+<main id="top">
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">A design skill for Claude</p>
+        <h1 style="margin-top:18px">One switch. <span>No slop.</span></h1>
+        <p class="lede">noslop teaches your agent how a designer would build the screen: solid surfaces, color only where data lives, one accent, and numbers set with care. Drag the handle, or press the switch.</p>
+        <div class="cta">
+          <a class="btn btn-primary buy" href="https://ryansstudio.gumroad.com/l/xkoxzl" target="_blank" rel="noopener">Get noslop · $29</a>
+          <a class="btn btn-ghost" href="#proof">See all six</a>
+        </div>
+        <p class="fine">One-time payment · instant download · Claude and Claude Code</p>
+      </div>
+
+      <div class="console" id="console">
+        <div class="tabs" role="tablist" aria-label="Example brief" id="tabs"></div>
+        <p class="prompt"><b>PROMPT</b><q id="prompt"></q></p>
+        <div class="stage"><div class="cmpwrap">
+          <div class="sides"><span class="chip l" id="chipL">← Without</span><span class="chip r" id="chipR">With noslop →</span></div>
+          <div class="cmp" id="cmp" style="--x:50%">
+            <img class="before" id="imgB" alt="">
+            <img class="after" id="imgA" alt="">
+            <div class="handle"><button class="grip" id="grip" role="slider" aria-label="Compare without and with noslop" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><i></i><i></i></button></div>
+          </div>
+        </div></div>
+        <div class="controls">
+          <div class="readout" aria-live="polite">
+            <span>Accent<b id="roAccent"></b></span>
+            <span>Register<b id="roReg"></b></span>
+          </div>
+          <button class="go" id="go" type="button"><i class="led" aria-hidden="true"></i><span id="goLabel">noslop it</span></button>
+        </div>
+        <p class="note">Real output, not retouched. Same prompt, two fresh agents: one without noslop, one with it.</p>
+      </div>
+    </div>
+  </header>
+
+  <section id="proof" style="padding-top:24px">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">All six briefs</p>
+        <h2>Not one lucky screen. Six different apps.</h2>
+        <p>Each pair came from the same prompt. Tap one to load it into the switch above.</p>
+      </div>
+      <div class="pairs" id="pairs"></div>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <div class="wrap">
+      <div class="stats" aria-label="What is in the skill">
+        <div class="stat"><span class="n">11</span><span class="l">rules distilled from a curated board</span></div>
+        <div class="stat"><span class="n">23</span><span class="l">slop signals it removes</span></div>
+        <div class="stat"><span class="n">14</span><span class="l">checks on every screenshot</span></div>
+        <div class="stat"><span class="n">6</span><span class="l">accents with exact hex values</span></div>
+        <div class="stat fill"><span class="n">1</span><span class="l">accent per screen</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rules" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">The language</p>
+        <h2>Craft beats effects.</h2>
+        <p>The premium feel comes from proportion, type, how numbers are set and controls that feel physical. noslop writes those down as values your agent can follow.</p>
+      </div>
+      <div class="bento">
+        <div class="cell c-a">
+          <h3>Color lives in data</h3>
+          <p>Surfaces stay solid. Color marks a value, a state or the one thing that matters. Remove the data and the screen is almost monochrome.</p>
+          <div class="viz">
+            <div class="bars" id="bars" aria-hidden="true"></div>
+            <div class="bars-l"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div>
+          </div>
+        </div>
+        <div class="cell c-b">
+          <h3>Controls that feel physical</h3>
+          <p>Dials with real ticks, sliders with a proper thumb, a notch on every knob.</p>
+          <div class="viz dial">
+            <svg width="200" height="170" viewBox="0 0 200 170" aria-hidden="true" id="dial"></svg>
+          </div>
+        </div>
+        <div class="cell c-c">
+          <h3>One accent</h3>
+          <p>Picked for the domain, used twice at most.</p>
+          <div class="viz swatches">
+            <span class="pick"><i style="background:#C6F432"></i>lime</span>
+            <span><i style="background:#FF6B1A"></i>orange</span>
+            <span><i style="background:#3D7BFF"></i>blue</span>
+            <span><i style="background:#3BD5FF"></i>cyan</span>
+            <span><i style="background:#9B6BFF"></i>violet</span>
+            <span><i style="background:#FF5A6E"></i>coral</span>
+          </div>
+        </div>
+        <div class="cell c-d">
+          <h3>Numeral first</h3>
+          <p>The number leads. Units step back.</p>
+          <div class="viz spec num"><span class="big">7</span><span class="unit">hr</span><span class="big">30</span><span class="unit">min</span></div>
+        </div>
+        <div class="cell c-e">
+          <h3>Fancy needs air</h3>
+          <p>A hard budget on what goes above the fold.</p>
+          <div class="viz mini">
+            <div><span>Hero numbers</span><b>1</b></div>
+            <div><span>Modules above the fold</span><b>≤ 3</b></div>
+            <div><span>Gradients</span><b>0 or 1</b></div>
+          </div>
+        </div>
+        <div class="cell c-f">
+          <h3>Real, imperfect data</h3>
+          <p>Cents, a pending charge, an empty day, one bad day.</p>
+          <div class="viz mini">
+            <div><span>Muni · pending</span><b>−2.50</b></div>
+            <div><span>Friday</span><b>no spend</b></div>
+            <div><span>Saturday</span><b style="color:var(--red)">over by 41.20</b></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section id="bans">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">The ban list</p>
+        <h2>Twenty-three things your agent stops doing.</h2>
+        <p>Each one is removed or justified in terms of meaning. "It looks nice" doesn't count.</p>
+      </div>
+      <ol class="bans">
+        <li><span>Gradients on cards, buttons or backgrounds</span></li>
+        <li><span>Decorative balance cards and brand washes</span></li>
+        <li><span>Glass and mesh nobody asked for</span></li>
+        <li><span>A second accent color</span></li>
+        <li><span>Rainbow category icons</span></li>
+        <li><span>"Hero card + list" on every screen</span></li>
+        <li><span>A big number with nothing explaining it</span></li>
+        <li><span>Meta joined with middle dots</span></li>
+        <li><span>Reflexive "+12%" chips</span></li>
+        <li><span>One bar highlighted for decoration</span></li>
+        <li><span>Perfect round demo numbers</span></li>
+        <li><span>Neon glow and glowing outlines</span></li>
+        <li><span>Emoji icons and three equal pills</span></li>
+        <li><span>Placeholder glyphs left in components</span></li>
+        <li><span>Every fact on the first screen</span></li>
+        <li><span>Tiny text to make things fit</span></li>
+        <li><span>Sentences inside charts</span></li>
+        <li><span>Callouts on every part of an object</span></li>
+        <li><span>Captions explaining imperfect data</span></li>
+        <li><span>Empty image frames</span></li>
+        <li><span>Food, photos or products replaced by a number</span></li>
+        <li><span>LED digits where nothing is hardware</span></li>
+        <li><span>Flat circles posing as knobs</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section id="workflow">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">How it works</p>
+        <h2>A plan you approve before a single frame is drawn.</h2>
+        <p>The agent commits to one idea, shows you the colors and a wireframe, and builds only after you say yes.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Find the core decision</h3><p>One structural idea only this product would have. A ledger organized by day. A sleep app whose axis is the night.</p></li>
+        <li><h3>Pick hero, register, accent</h3><p>Dark or light by domain, one accent from six, a hero that fits what people opened the app for.</p></li>
+        <li><h3>Write the plan</h3><p>Hex values, type sizes, a wireframe, where the accent goes, and a density count.</p></li>
+        <li class="gate"><h3>You confirm</h3><p>Nothing gets built until you approve the direction.</p></li>
+        <li><h3>Build and self-check</h3><p>Starts from your kit or the starter component, screenshots each screen, runs the 14-point checklist.</p></li>
+        <li><h3>Report honestly</h3><p>What matched the plan, what deviated, and any defects found in your kit.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section id="budget">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Density budget</p>
+        <h2>Fancy needs air. So there's a hard limit.</h2>
+        <p>When content doesn't fit, it moves below the fold, to a sheet, or out. Type never shrinks to make room.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Rule</th><th scope="col">Budget</th></tr></thead>
+          <tbody>
+            <tr><td>Hero numbers per screen</td><td>1</td></tr>
+            <tr><td>Modules above the fold</td><td>≤ 3</td></tr>
+            <tr><td>Charts per module</td><td>≤ 1</td></tr>
+            <tr><td>Text layers above the fold</td><td>≤ 20</td></tr>
+            <tr><td>Minimum type size</td><td>15 / 13 / 12 pt</td></tr>
+            <tr><td>Accent-colored UI elements</td><td>≤ 2</td></tr>
+            <tr><td>Gradients</td><td>0 or 1</td></tr>
+            <tr><td>Explanatory sentences</td><td>≤ 1</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="frame-note">Measured on a 402 × 874 frame before scrolling.</p>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section id="install">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Install</p>
+        <h2>Two minutes, then it triggers on its own.</h2>
+        <p>You get one .skill file. It works in Claude on the web and desktop, and in Claude Code.</p>
+      </div>
+      <div class="install">
+        <div class="inst">
+          <h3>Claude app</h3>
+          <ol>
+            <li>Turn on <b>Code execution and file creation</b> in Settings.</li>
+            <li>Open <b>Customize → Skills</b>, choose <b>Upload a skill</b>.</li>
+            <li>Upload <b>noslop.skill</b>. Done.</li>
+          </ol>
+        </div>
+        <div class="inst">
+          <h3>Claude Code</h3>
+<pre><span class="c"># a .skill file is a zip; unpack it into your skills folder</span>
+unzip noslop.skill -d ~/.claude/skills/
+
+<span class="c"># check it's there</span>
+ls ~/.claude/skills/noslop</pre>
+        </div>
+      </div>
+      <div style="margin-top:28px;display:grid;gap:12px">
+        <p class="eyebrow">It wakes up when you say</p>
+        <div class="triggers"><code>this looks AI</code><code>not fancy enough</code><code>too generic</code><code>AI 感</code><code>模板感</code><code>use noslop</code><code>design an app screen</code></div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section id="pricing">
+    <div class="wrap">
+      <div class="price">
+        <div class="l">
+          <p class="eyebrow">noslop skill</p>
+          <div class="amt"><span class="cur">$</span><span class="big">29</span><span class="per">once</span></div>
+          <p style="color:var(--fg2);font-size:16px;max-width:28em">One payment on Gumroad. You download the skill file right after checkout.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-primary buy" href="https://ryansstudio.gumroad.com/l/xkoxzl" target="_blank" rel="noopener">Get noslop</a></div>
+          <p class="fine" style="margin-top:0">Checkout on Gumroad</p>
+        </div>
+        <div class="r">
+          <p class="eyebrow">What you get</p>
+          <ul>
+            <li>The noslop .skill file, ready to upload under Customize → Skills</li>
+            <li>The workflow, 11 rules, craft values and the 23-item ban list</li>
+            <li>A starter component your agent copies instead of guessing</li>
+            <li>The 14-point checklist it runs on every screenshot</li>
+            <li>An optional Soft Glass register, used only when you ask for it</li>
+            <li>Works in Figma (via the Figma connector), HTML and React, or a written plan</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:24px">
+    <div class="wrap">
+      <div class="sec-head"><p class="eyebrow">FAQ</p><h2>Questions</h2></div>
+      <div class="faq">
+        <details open><summary>What is a Claude skill?</summary><p>A folder of instructions Claude loads when a task matches. noslop is one markdown file that tells Claude how to plan, build and check app UI. You install it once and it loads itself when you design.</p></details>
+        <details><summary>Are the before/after screens real?</summary><p>Yes. Each pair came from the same prompt, given to two separate agents. One had noslop and one didn't. The screenshots are not edited.</p></details>
+        <details><summary>Which tools does it work with?</summary><p>The Claude app on web, desktop and mobile, and Claude Code. Any agent that reads Claude-style skill folders can load it too.</p></details>
+        <details><summary>Is it only for dark UI?</summary><p>No. Dark is the default, and booking, travel, retail and productivity screens switch to the light register automatically. Glass and mesh are available too, but only when you ask.</p></details>
+        <details><summary>Will every app look the same?</summary><p>The first step forces one structural idea that only your product would have, and the accent and layout change from screen to screen. The shared part is the discipline.</p></details>
+        <details><summary>What are the purchase terms?</summary><p>Checkout, receipts and terms are handled on the Gumroad listing. Check the listing before you buy.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <h2>Stop shipping the app everyone's agent already designed.</h2>
+      <div class="cta">
+        <a class="btn btn-primary buy" href="https://ryansstudio.gumroad.com/l/xkoxzl" target="_blank" rel="noopener">Get noslop · $29</a>
+        <a class="btn btn-ghost" href="#top">Try the switch again</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>noslop by <a href="../">Ryan&#x27;s Studio</a></span>
+    <span>Built for agents that would rather design than decorate.</span>
+    <a href="https://ryansstudio.gumroad.com/l/xkoxzl" target="_blank" rel="noopener">Store</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var CHECKOUT = "https://ryansstudio.gumroad.com/l/xkoxzl";
+  document.querySelectorAll('.buy').forEach(function(a){ a.href = CHECKOUT; });
+
+  var BRIEFS = [
+    {id:1, tab:"Budget", prompt:"The home screen of a personal budgeting app that helps people control daily spending.", accent:"Electric blue", hex:"#3D7BFF", reg:"Dark"},
+    {id:2, tab:"Recipe", prompt:"The recipe detail screen of a home-cooking app.", accent:"Signal orange", hex:"#FF6B1A", reg:"Light"},
+    {id:3, tab:"Film", prompt:"The profile screen of a photo-sharing app for film photographers.", accent:"Signal orange", hex:"#FF6B1A", reg:"Dark"},
+    {id:4, tab:"Home", prompt:"The living-room control screen of a smart home app.", accent:"Signal orange", hex:"#FF6B1A", reg:"Dark"},
+    {id:5, tab:"Shoe", prompt:"The product detail screen for a running shoe in a store app.", accent:"Signal orange", hex:"#FF6B1A", reg:"Light"},
+    {id:6, tab:"Ring", prompt:"The morning home screen of a smart-ring health app.", accent:"Lime", hex:"#C6F432", reg:"Dark"}
+  ];
+  var cur = 3; // smart home first
+
+  var cmp=document.getElementById('cmp'), grip=document.getElementById('grip'), imgA=document.getElementById('imgA'), imgB=document.getElementById('imgB');
+  var go=document.getElementById('go'), goLabel=document.getElementById('goLabel'), chipL=document.getElementById('chipL'), chipR=document.getElementById('chipR');
+  var tabs=document.getElementById('tabs'), pairs=document.getElementById('pairs');
+  var x=50, anim=null;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function setX(v){
+    x=Math.max(0,Math.min(100,v));
+    cmp.style.setProperty('--x', x+'%');
+    grip.setAttribute('aria-valuenow', Math.round(x));
+    grip.setAttribute('aria-valuetext', Math.round(100-x)+'% with noslop');
+    chipL.style.opacity = x<8 ? .35 : 1;
+    chipR.style.opacity = x>92 ? .35 : 1;
+    var on = x<1;
+    go.classList.toggle('on', on);
+    goLabel.textContent = on ? 'Show without' : 'noslop it';
+  }
+
+  function sweep(to){
+    if(anim) cancelAnimationFrame(anim);
+    var from=x, dur=reduce?1:950, t0=null;
+    cmp.classList.add('scanning');
+    function step(t){
+      if(!t0) t0=t;
+      var p=Math.min(1,(t-t0)/dur), e=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;
+      setX(from+(to-from)*e);
+      if(p<1) anim=requestAnimationFrame(step); else { anim=null; cmp.classList.remove('scanning'); }
+    }
+    anim=requestAnimationFrame(step);
+  }
+
+  go.addEventListener('click', function(){ sweep(x<1 ? 100 : 0); });
+
+  // drag
+  var dragging=false;
+  function fromEvent(e){ var r=cmp.getBoundingClientRect(); return (e.clientX-r.left)/r.width*100; }
+  cmp.addEventListener('pointerdown', function(e){
+    dragging=true; if(anim){cancelAnimationFrame(anim);anim=null;cmp.classList.remove('scanning');}
+    cmp.setPointerCapture(e.pointerId); setX(fromEvent(e));
+  });
+  cmp.addEventListener('pointermove', function(e){ if(dragging) setX(fromEvent(e)); });
+  ['pointerup','pointercancel'].forEach(function(n){ cmp.addEventListener(n, function(){ dragging=false; }); });
+  grip.addEventListener('keydown', function(e){
+    if(e.key==='ArrowLeft'){ setX(x-5); e.preventDefault(); }
+    if(e.key==='ArrowRight'){ setX(x+5); e.preventDefault(); }
+    if(e.key==='Home'){ setX(0); e.preventDefault(); }
+    if(e.key==='End'){ setX(100); e.preventDefault(); }
+  });
+
+  function load(i, keep){
+    cur=i; var b=BRIEFS[i];
+    imgB.src='shots/'+b.id+'-before.webp'; imgB.alt=b.tab+' screen made without noslop';
+    imgA.src='shots/'+b.id+'-after.webp'; imgA.alt=b.tab+' screen made with noslop';
+    document.getElementById('prompt').textContent=b.prompt;
+    document.getElementById('roAccent').innerHTML='<i class="sw" style="background:'+b.hex+'"></i>'+b.accent;
+    document.getElementById('roReg').textContent=b.reg;
+    tabs.querySelectorAll('.tab').forEach(function(t,k){ t.setAttribute('aria-selected', String(k===i)); t.tabIndex = k===i?0:-1; });
+    pairs.querySelectorAll('.pair').forEach(function(p,k){ p.setAttribute('aria-current', String(k===i)); });
+    if(!keep) setX(50);
+  }
+
+  BRIEFS.forEach(function(b,i){
+    var t=document.createElement('button'); t.className='tab'; t.type='button'; t.setAttribute('role','tab'); t.textContent=b.tab;
+    t.addEventListener('click', function(){ load(i); });
+    t.addEventListener('keydown', function(e){
+      if(e.key==='ArrowRight'||e.key==='ArrowLeft'){ var n=(i+(e.key==='ArrowRight'?1:5))%6; load(n); tabs.children[n].focus(); e.preventDefault(); }
+    });
+    tabs.appendChild(t);
+
+    var p=document.createElement('button'); p.className='pair'; p.type='button';
+    p.setAttribute('aria-label','Load the '+b.tab+' example');
+    p.innerHTML='<div class="ims"><img loading="lazy" src="shots/'+b.id+'-before.webp" alt=""><img loading="lazy" src="shots/'+b.id+'-after.webp" alt=""></div>'+
+      '<div class="cap"><span>'+b.tab+'</span><small>'+b.reg.toLowerCase()+'</small></div>';
+    p.addEventListener('click', function(){ load(i); document.getElementById('console').scrollIntoView({behavior: reduce?'auto':'smooth', block:'center'}); });
+    pairs.appendChild(p);
+  });
+  load(cur);
+
+  // rule viz: hour bars, current hour lit
+  var bars=document.getElementById('bars'), vals=[2,1,0,0,0,1,5,12,26,18,9,14,22,11,8,10,16,7,19,31,38,24,12,5];
+  vals.forEach(function(v,i){ var e=document.createElement('i'); e.style.height=Math.max(4,v/38*100)+'%'; if(i===20) e.className='now'; bars.appendChild(e); });
+
+  // dial: ticks with an accent current-value tick
+  var d=document.getElementById('dial'), cx=100, cy=100, r=78, o='';
+  for(var k=0;k<=30;k++){
+    var a=(-210+k*8)*Math.PI/180, major=k%5===0, len=major?12:7;
+    var x1=cx+Math.cos(a)*r, y1=cy+Math.sin(a)*r, x2=cx+Math.cos(a)*(r-len), y2=cy+Math.sin(a)*(r-len);
+    o+='<line x1="'+x1.toFixed(1)+'" y1="'+y1.toFixed(1)+'" x2="'+x2.toFixed(1)+'" y2="'+y2.toFixed(1)+'" stroke="#8E8E93" stroke-width="'+(major?1.6:1)+'" stroke-linecap="round"/>';
+  }
+  var ac=(-210+19*8)*Math.PI/180;
+  o+='<line x1="'+(cx+Math.cos(ac)*(r+4)).toFixed(1)+'" y1="'+(cy+Math.sin(ac)*(r+4)).toFixed(1)+'" x2="'+(cx+Math.cos(ac)*(r-16)).toFixed(1)+'" y2="'+(cy+Math.sin(ac)*(r-16)).toFixed(1)+'" stroke="#C6F432" stroke-width="2.5" stroke-linecap="round"/>';
+  o+='<text x="100" y="108" text-anchor="middle" fill="#F5F5F7" font-family="Geist, system-ui, sans-serif" font-size="34" font-weight="300" letter-spacing="-1">21.5°</text>';
+  o+='<text x="100" y="130" text-anchor="middle" fill="#8E8E93" font-family="Geist Mono, ui-monospace, monospace" font-size="11" letter-spacing="1">HEATING</text>';
+  d.innerHTML=o;
+})();
+</script>
+
+</body>
+</html>

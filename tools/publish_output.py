@@ -134,6 +134,7 @@ def main():
                     'published': datetime.date.today().isoformat()})
     reg.write_text(json.dumps(data, ensure_ascii=False, indent=2))
     print(f'Added {label} -> showcase/{slug}.html')
+    subprocess.run([sys.executable, str(ROOT / 'tools' / 'sync_outputs.py')], check=True)
 
     if push:
         def git(*a): return subprocess.run(['git', '-C', str(ROOT), *a], check=True, capture_output=True, text=True).stdout

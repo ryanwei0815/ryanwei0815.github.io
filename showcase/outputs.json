@@ -1,5 +1,15 @@
 [
   {
+    "slug": "ds-studio-event-sheet",
+    "label": "RUN 009 · DS STUDIO EVENT SHEET",
+    "type": "design-system",
+    "products": [
+      "ds-studio"
+    ],
+    "provenance": "new-sample",
+    "published": "2026-11-30"
+  },
+  {
     "slug": "tare",
     "label": "RUN 006 · TARE",
     "type": "case-study",

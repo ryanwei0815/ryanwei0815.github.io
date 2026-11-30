@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "tare",
+    "label": "RUN 006 · TARE",
+    "type": "case-study",
+    "products": [
+      "case-factory-pro"
+    ],
+    "provenance": "new-sample",
+    "published": "2026-11-30"
+  },
+  {
+    "slug": "hitch",
+    "label": "RUN 001 · HITCH",
+    "type": "case-study",
+    "products": [
+      "case-factory-pro"
+    ],
+    "provenance": "new-sample",
+    "published": "before registry"
+  },
+  {
+    "slug": "punch-burgers",
+    "label": "RUN 002 · PUNCH BURGERS",
+    "type": "case-study",
+    "products": [
+      "case-factory-pro",
+      "ticket-icons-sample"
+    ],
+    "provenance": "new-sample",
+    "published": "before registry"
+  },
+  {
+    "slug": "ticket-icons",
+    "label": "PREVIEW 003 · TICKET ICONS",
+    "type": "icon-set",
+    "products": [
+      "ticket-icons-sample",
+      "case-factory-pro"
+    ],
+    "provenance": "experience-preview",
+    "published": "before registry"
+  },
+  {
+    "slug": "ds-studio-screenshot-to-library",
+    "label": "RUN 005 · DS STUDIO FROM ONE SCREENSHOT",
+    "type": "design-system",
+    "products": [
+      "ds-studio"
+    ],
+    "provenance": "new-sample",
+    "published": "before registry"
+  },
+  {
+    "slug": "ds-studio-sticker-sheet",
+    "label": "RUN 004 · DS STUDIO STICKER SHEET",
+    "type": "design-system",
+    "products": [
+      "ds-studio"
+    ],
+    "provenance": "original-archive",
+    "published": "before registry"
+  },
+  {
+    "slug": "noslop-before-after",
+    "label": "PREVIEW 005 · NOSLOP BEFORE / AFTER",
+    "type": "ui-demo",
+    "products": [
+      "noslop"
+    ],
+    "provenance": "experience-preview",
+    "published": "before registry"
+  }
+]

@@ -1,5 +1,25 @@
 [
   {
+    "slug": "linger",
+    "label": "RUN 011 · LINGER",
+    "type": "case-study",
+    "products": [
+      "case-factory-pro"
+    ],
+    "provenance": "new-sample",
+    "published": "2026-12-01"
+  },
+  {
+    "slug": "isotherm",
+    "label": "RUN 010 · ISOTHERM",
+    "type": "case-study",
+    "products": [
+      "case-factory-pro"
+    ],
+    "provenance": "new-sample",
+    "published": "2026-12-01"
+  },
+  {
     "slug": "ds-studio-event-sheet",
     "label": "RUN 009 · DS STUDIO EVENT SHEET",
     "type": "design-system",

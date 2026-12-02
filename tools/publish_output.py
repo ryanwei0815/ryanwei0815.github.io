@@ -21,7 +21,7 @@ The folder holds images plus an `output.json`:
     "input":   {"en": "...", "zh": "..."},
     "scope":   [{"en": "...", "zh": "..."}],
     "formats": [{"en": "...", "zh": "..."}],
-    "version": "Case Factory v6.3",
+    "version": "Case Factory v6.4",
     "limits":  [{"en": "...", "zh": "..."}]
   }
 }

@@ -1,5 +1,15 @@
 [
   {
+    "slug": "collar",
+    "label": "RUN 012 · COLLAR",
+    "type": "case-study",
+    "products": [
+      "case-factory-pro"
+    ],
+    "provenance": "new-sample",
+    "published": "2026-12-05"
+  },
+  {
     "slug": "linger",
     "label": "RUN 011 · LINGER",
     "type": "case-study",

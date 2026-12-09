@@ -1,5 +1,15 @@
 [
   {
+    "slug": "trait-brand-extension",
+    "label": "RUN 014 · TRAIT EXTENSION",
+    "type": "case-study",
+    "products": [
+      "brand-studio"
+    ],
+    "provenance": "new-sample",
+    "published": "2026-12-09"
+  },
+  {
     "slug": "dibs",
     "label": "RUN 013 · DIBS",
     "type": "case-study",

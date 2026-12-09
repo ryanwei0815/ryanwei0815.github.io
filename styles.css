@@ -416,3 +416,9 @@ pre .c{color:var(--faint)}
 .bnote{margin:0;font-size:15px}
 .bnote a{color:var(--fg);text-underline-offset:3px}
 /*/bundle*/
+/*brand-studio*/
+.c-g{grid-column:span 6}
+.c-g .cell-img img{aspect-ratio:16/7;object-fit:cover;object-position:center 35%}
+@media (max-width:900px){.c-g{grid-column:span 6}.c-g .cell-img img{aspect-ratio:16/10}}
+.badge-soon{background:transparent;color:var(--muted);border:1px solid currentColor}
+.btn.is-soon{opacity:.55;cursor:not-allowed;pointer-events:none}

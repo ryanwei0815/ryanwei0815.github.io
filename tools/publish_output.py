@@ -11,7 +11,7 @@ The folder holds images plus an `output.json`:
   "title":   {"en": "Tare", "zh": "Tare"},         # card label and page title
   "headline":{"en": "...", "zh": "..."},           # detail page H1 (optional, defaults to title)
   "type": "case-study",                            # case-study | design-system | ui-demo | icon-set
-  "products": ["case-factory-pro"],                # noslop | case-factory-pro | ds-studio | ticket-icons-sample
+  "products": ["case-factory-pro"],                # noslop | case-factory-pro | ds-studio | ticket-icons-sample | brand-studio
   "provenance": "new-sample",                      # new-sample | experience-preview | original-archive | demo-placeholder
   "summary": {"en": "...", "zh": "..."},           # one or two sentences for the card
   "cover": "01-cover.png",                         # card image and page hero
@@ -33,7 +33,7 @@ from PIL import Image
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = 'https://ryanwei0815.github.io'
-PRODUCTS = {'noslop': 'noslop', 'case-factory-pro': 'Case Factory Pro', 'ds-studio': 'DS Studio', 'ticket-icons-sample': 'Ticket Icons Sample'}
+PRODUCTS = {'noslop': 'noslop', 'case-factory-pro': 'Case Factory Pro', 'ds-studio': 'DS Studio', 'ticket-icons-sample': 'Ticket Icons Sample', 'brand-studio': 'Brand Studio'}
 TYPES = {'case-study': ('Case study', '案例'), 'design-system': ('Design system', '设计系统'), 'ui-demo': ('UI demo', '界面演示'), 'icon-set': ('Icon set', '图标集')}
 PROV = {'new-sample': ('New sample', '新生成样例'), 'experience-preview': ('Experience preview', '体验预览'),
         'original-archive': ('Original archive', '原始存档'), 'demo-placeholder': ('Demo placeholder', '演示占位')}

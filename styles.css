@@ -422,3 +422,7 @@ pre .c{color:var(--faint)}
 @media (max-width:900px){.c-g{grid-column:span 6}.c-g .cell-img img{aspect-ratio:16/10}}
 .badge-soon{background:transparent;color:var(--muted);border:1px solid currentColor}
 .btn.is-soon{opacity:.55;cursor:not-allowed;pointer-events:none}
+
+.c-g,.c-h{grid-column:span 3}
+.c-g .cell-img img,.c-h .cell-img img{aspect-ratio:16/10;object-fit:cover;object-position:center}
+@media (max-width:900px){.c-g,.c-h{grid-column:span 6}}

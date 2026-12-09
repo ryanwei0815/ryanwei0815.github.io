@@ -2,7 +2,7 @@
 """Copy Showcase cards into every page that lists outputs.
 
 showcase.html is the source of truth. This rewrites:
-- index.html: the newest output for each skill (Case Factory, Brand Studio, DS Studio, noslop)
+- index.html: the newest output for each skill (Case Factory, Brand Studio, UI Master, DS Studio, noslop)
 - products/<id>.html: every output made with that product, newest first
 - case-factory/index.html: a "More runs" row with every Case Factory output
 Run it after adding or editing a card. publish_output.py calls it automatically.
@@ -13,7 +13,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 CARD = re.compile(r'<article class="oc[^"]*" data-type="[^"]*" data-products="([^"]*)">.*?</article>', re.S)
 NUM = re.compile(r'oc-lbl"><span>(?:RUN|PREVIEW|ARCHIVE) (\d{3})')
 ROW = re.compile(r'(<div class="out-row">)(?:\s*<article class="oc.*?</article>)*\s*(</div>)', re.S)
-HOME_ORDER = ['case-factory-pro', 'brand-studio', 'ds-studio', 'noslop']
+HOME_ORDER = ['case-factory-pro', 'brand-studio', 'ui-master', 'ds-studio', 'noslop']
 
 def cards():
     s = (ROOT / 'showcase.html').read_text()

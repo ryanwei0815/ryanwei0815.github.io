@@ -1,5 +1,15 @@
 [
   {
+    "slug": "dibs",
+    "label": "RUN 013 · DIBS",
+    "type": "case-study",
+    "products": [
+      "case-factory-pro"
+    ],
+    "provenance": "new-sample",
+    "published": "2026-12-09"
+  },
+  {
     "slug": "collar",
     "label": "RUN 012 · COLLAR",
     "type": "case-study",

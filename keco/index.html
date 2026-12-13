@@ -183,7 +183,7 @@ svg.i{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;stro
 
 /* agent dock (KECO-1177 #3) */
 .agent{width:360px;flex:none;display:none;flex-direction:column;background:var(--card);border-left:2px solid var(--ac);box-shadow:-12px 0 30px -18px color-mix(in srgb,var(--ac) 50%,transparent)}
-.ws.hasagent.agentopen .agent{display:flex}
+.app.hasagent.agopen .agent{display:flex}
 .agent-h{display:flex;align-items:center;gap:10px;padding:12px 12px 12px 14px;background:linear-gradient(180deg,var(--acbg),var(--card));border-bottom:1px solid var(--line)}
 .agent-h .dot{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:linear-gradient(135deg,var(--ac),var(--ac3));color:#fff}
 .agent-h .dot svg{fill:#fff;stroke:none;width:16px;height:16px}
@@ -1015,6 +1015,18 @@ html[lang="en"] .hhero h1{letter-spacing:-.02em}
 .pb-clean{display:flex;align-items:center;gap:10px;justify-content:space-between;margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--bg2);font-size:13px;color:var(--tx2)}
 #setBtn.on{color:var(--ac)}#setBtn.on .ic{background:var(--acbg)}
 @media (max-width:860px){.mdl.acmdl{height:auto}.acmdl .acwrap{grid-template-columns:1fr}.acmdl .acnav{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line)}.acmdl .acnav button{flex:none}.acmdl .acbody{padding:4px 16px 20px}.stat3 b{font-size:18px}.stat3>div{padding:12px}.pbrowse{grid-template-columns:1fr}.pbrowse aside{border-right:0;border-bottom:1px solid var(--line);flex-direction:row;overflow-x:auto;gap:6px}.pbrowse aside button{flex:none}.pb-t,.pb-s{display:none}.kv{flex-wrap:wrap;gap:8px}.kv .k{width:100%}}
+.tgl-side{display:grid}
+.app.noside2 .side{display:none}
+.showchat svg.i{width:15px;height:15px}
+@media (min-width:861px){
+  .agent{width:380px;position:static;border-left:0;border-right:1px solid var(--line);box-shadow:none;background:var(--card)}
+  .agent #agentClose{display:none}
+  .app.hasagent.agopen .agent-tab{display:none!important}
+}
+@media (min-width:861px) and (max-width:1180px){.app.agopen .side{display:none}.agent{width:340px}}
+@media (max-width:860px){.tgl-side{display:none}.app.noside2 .side{display:flex}}
+.top>*{flex-shrink:0}.top .search{flex:1 1 120px;min-width:0}.top .search input{min-width:0;width:100%}.top .crumb{flex-shrink:1;min-width:0;overflow:hidden}
+@media (min-width:861px) and (max-width:1320px){.app.agopen:not(.noside2) .top .search{display:none}}
 </style>
 </head>
 <body>
@@ -1053,7 +1065,7 @@ html[lang="en"] .hhero h1{letter-spacing:-.02em}
     <symbol id="i-col" viewBox="0 0 24 24"><rect x="3" y="4" width="12" height="16" rx="1.5"/><path d="M9 4v16M19 9v6M16 12h6"/></symbol>
     <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 5h16l-6 8v6l-4-2v-4z"/></symbol>
     <symbol id="i-sort" viewBox="0 0 24 24"><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"/></symbol>
-    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></symbol>
+    <symbol id="i-shrink" viewBox="0 0 24 24"><path d="M20 10h-6V4M4 14h6v6M14 10l7-7M10 14l-7 7"/></symbol><symbol id="i-sidebar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></symbol><symbol id="i-expand" viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></symbol>
     <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></symbol>
     <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4M11 8v6M8 11h6"/></symbol>
     <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
@@ -1089,6 +1101,15 @@ html[lang="en"] .hhero h1{letter-spacing:-.02em}
   <div class="scrim" id="scrim"></div>
   <aside class="side" id="side"></aside>
 
+  <aside class="agent" id="agent" aria-label="Agent 面板">
+        <div class="side-h agent-sh"><div style="flex:1;min-width:0"><h2 id="agTitle">Agent</h2><p>在「<span id="agProj"></span>」里对话，产出物自动归档。</p></div><button class="ib" id="agentClose" title="收起面板"><svg class="i"><use href="#i-x"/></svg></button></div>
+        <div class="side-top"><div class="agrow"><button class="snew" id="agentClear"><svg class="i"><use href="#i-plus"/></svg>新对话</button><button class="ib bd" id="agHist" title="历史对话"><svg class="i"><use href="#i-clock"/></svg></button></div></div>
+        <div class="dtabs" id="dtabs"></div>
+        <div class="thread" id="aThread"></div>
+        <div class="dockplan" id="dockPlan"></div>
+        <div class="agent-f"><div class="composer"><textarea id="aIn" rows="1" placeholder="让 Agent 生成地图、GDD、脚本或数据表…"></textarea><button class="send" id="aSend" aria-label="发送"><svg class="i"><use href="#i-send"/></svg></button></div></div>
+      </aside>
+
   <main class="main">
     <header class="top" id="top"></header>
     <div class="ws" id="ws">
@@ -1123,14 +1144,7 @@ html[lang="en"] .hhero h1{letter-spacing:-.02em}
         <section class="view sys" id="v-system"></section>
       </div>
       <button class="agent-tab" id="agentTab" title="展开 Agent 面板"><svg class="i"><use href="#i-ai"/></svg><span class="tipl">打开 Agent</span></button>
-      <aside class="agent" id="agent" aria-label="Agent 面板">
-        <div class="side-h agent-sh"><div style="flex:1;min-width:0"><h2 id="agTitle">Agent</h2><p>在「<span id="agProj"></span>」里对话，产出物自动归档。</p></div><button class="ib" id="agentClose" title="收起面板"><svg class="i"><use href="#i-x"/></svg></button></div>
-        <div class="side-top"><div class="agrow"><button class="snew" id="agentClear"><svg class="i"><use href="#i-plus"/></svg>新对话</button><button class="ib bd" id="agHist" title="历史对话"><svg class="i"><use href="#i-clock"/></svg></button></div></div>
-        <div class="dtabs" id="dtabs"></div>
-        <div class="thread" id="aThread"></div>
-        <div class="dockplan" id="dockPlan"></div>
-        <div class="agent-f"><div class="composer"><textarea id="aIn" rows="1" placeholder="让 Agent 生成地图、GDD、脚本或数据表…"></textarea><button class="send" id="aSend" aria-label="发送"><svg class="i"><use href="#i-send"/></svg></button></div></div>
-      </aside>
+      
     </div>
   </main>
 </div>
@@ -1244,8 +1258,10 @@ window.addEventListener('hashchange',route);
 $$('.rb[data-go]').forEach(b=>b.onclick=()=>{st.fromAgent=null;go(b.dataset.go)});
 function applyTheme(t){const r=document.documentElement;if(t==='system')delete r.dataset.theme;else r.dataset.theme=t;store.set('theme',t)}
 $('#setBtn').onclick=()=>openAccount('account');$('#mNew').onclick=e=>createMenu(e.currentTarget);$('#mDesign').onclick=designSheet;
-$('#logoBtn').onclick=()=>{st.collapsed=!st.collapsed;$('#app').classList.toggle('collapsed',st.collapsed);if(st.collapsed){st._agWas=st.agentOpen;st.agentOpen=false}else if(st._agWas){st.agentOpen=true}renderDock();renderTop();toast(st.collapsed?'已收起两侧面板，再点 Logo 展开':'已展开面板')};
+$('#logoBtn').onclick=()=>{const anyOpen=!st.sideHidden||st.agentOpen;if(anyOpen){st._was={a:st.agentOpen};st.agentOpen=false;store.set('agentOpen',false);setSide(true)}else{st.agentOpen=st._was?st._was.a:false;store.set('agentOpen',st.agentOpen);setSide(false)}renderDock();renderTop();toast(anyOpen?'已收起所有面板，再点 Logo 展开':'已展开面板')};
 {const t=store.get('theme',null);if(t&&t!=='system')document.documentElement.dataset.theme=t}
+st.sideHidden=store.get('sideHidden',false);$('#app').classList.toggle('noside2',st.sideHidden);
+function setSide(h){st.sideHidden=h;store.set('sideHidden',h);if(!h&&st.collapsed){st.collapsed=false;$('#app').classList.remove('collapsed')}$('#app').classList.toggle('noside2',h);renderTop()}
 const openSide=()=>{$('#side').classList.add('open');$('#scrim').classList.add('on')};
 const closeSide=()=>{$('#side').classList.remove('open');$('#scrim').classList.remove('on')};
 $('#scrim').onclick=closeSide;
@@ -1382,8 +1398,9 @@ function renderTop(){
   if(v==='map'){const m=st.map&&D.maps.find(x=>x.id===st.map);crumb=P+`<b>Map</b>`+(m?` / <b>${esc(m.name)}</b>`:'')}
   if(v==='system')crumb='<span>GDD</span>/ <b>kk test</b>';
   const back=st.fromAgent&&v!=='home'?`<button class="backchat" id="backChat" title="回到刚才的 Agent 对话">${ic('back')}回到对话</button>`:'';
-  t.innerHTML=`<button class="ib ham" id="ham" aria-label="打开侧栏">${ic('menu')}</button>${back}<span class="crumb">${crumb}</span><label class="search">${ic('search')}<input id="gsearch" placeholder="Search for..."></label><span class="sp"></span><button class="btn soft newbtn-top hide-m" id="topNew">${ic('plus')}新建</button>${right}${AGENT_VIEWS.includes(v)?`<button class="btn ${st.agentOpen?'soft on':'out'} agbtn" id="agBtn" title="${st.agentOpen?'收起':'打开'} Agent 面板" aria-pressed="${!!st.agentOpen}">${ic('ai')}<span class="hide-m">Agent</span></button>`:''}<button class="av" data-acct title="账户">1</button>`;
+  t.innerHTML=`<button class="ib ham" id="ham" aria-label="打开侧栏">${ic('menu')}</button><button class="ib tgl-side" id="sideTgl" title="${st.sideHidden?'展开侧栏':'收起侧栏'}" aria-label="${st.sideHidden?'展开侧栏':'收起侧栏'}" aria-pressed="${!st.sideHidden}">${ic('sidebar')}</button>${back}<span class="crumb">${crumb}</span><label class="search">${ic('search')}<input id="gsearch" placeholder="Search for..."></label><span class="sp"></span><button class="btn soft newbtn-top hide-m" id="topNew">${ic('plus')}新建</button>${right}${AGENT_VIEWS.includes(v)?(st.agentOpen?`<button class="ib agbtn" id="agBtn" title="隐藏对话，展开画布" aria-label="隐藏对话" aria-pressed="true">${ic('expand')}</button>`:`<button class="btn out agbtn showchat" id="agBtn" title="显示 Agent 对话" aria-pressed="false">${ic('shrink')}<span class="hide-m">显示对话</span></button>`):''}<button class="av" data-acct title="账户">1</button>`;
   const agb=$('#agBtn');if(agb)agb.onclick=()=>{if(st.collapsed){st.collapsed=false;$('#app').classList.remove('collapsed')}st.dockTab='agent';setAgent(!st.agentOpen)};
+  $('#sideTgl').onclick=()=>setSide(!st.sideHidden);
   $('#ham').onclick=openSide;$('#topNew').onclick=e=>{e.stopPropagation();createMenu(e.currentTarget)};const sb=$('#shareBtn');if(sb)sb.onclick=()=>openShare(shareName);
   const bc=$('#backChat');if(bc)bc.onclick=()=>{if(st.fromAgent==='home'||!AGENT_VIEWS.includes(st.view)){go('home')}else{setAgent(true);st.dockTab='agent';st.panelHist=false;renderDock();$('#aIn').focus()}};
   const ht=$('#hTour');if(ht)ht.onclick=()=>tour(0);const hn=$('#hNew');if(hn)hn.onclick=()=>openCreateProject();const hc=$('#hClear');if(hc)hc.onclick=newChat;
@@ -1465,7 +1482,7 @@ function refreshPanel(){const a=$('#aThread');$('#agHist').classList.toggle('on'
   a.innerHTML=D.agent.length?threadHTML():`<div class="agent-empty">${ic('chat')}<p>问问项目数据，或让我生成地图、GDD、脚本和数据表。</p><div class="pchips">${PROMPTS.map(p=>`<button class="pchip" data-q="${esc(p.q)}">${p.t}</button>`).join('')}</div></div>`;bindThread(a);a.scrollTop=1e6;$('#agProj').textContent=curProj().name}
 function agentPrefill(t){if(AGENT_VIEWS.includes(st.view)){setAgent(true);$('#aIn').value=t;$('#aIn').focus()}else{go('home');setTimeout(()=>{const i=$('#hIn');if(i){i.value=t;i.focus()}},50)}}
 function setAgent(open){st.agentOpen=open;store.set('agentOpen',open);renderDock();if($('#agBtn'))renderTop()}
-function renderDock(){const ws=$('#ws');ws.classList.toggle('hasagent',AGENT_VIEWS.includes(st.view));ws.classList.toggle('agentopen',st.agentOpen);
+function renderDock(){const ws=$('#ws'),ha=AGENT_VIEWS.includes(st.view);ws.classList.toggle('hasagent',ha);ws.classList.toggle('agentopen',st.agentOpen);$('#app').classList.toggle('hasagent',ha);$('#app').classList.toggle('agopen',ha&&!!st.agentOpen);
   const ag=$('#agent');const hasPlan=false;if(!hasPlan)st.dockTab='agent';
   ag.classList.toggle('hasplan',!!hasPlan);ag.classList.toggle('plan',!!hasPlan&&st.dockTab==='plan');
   $('#dtabs').innerHTML=hasPlan?`<div class="seg sfull"><button data-dt="agent" class="${st.dockTab!=='plan'?'on':''}">${ic('ai')}Agent</button><button data-dt="plan" class="${st.dockTab==='plan'?'on':''}">${ic('map')}Plan details</button></div>`:'';
@@ -2124,7 +2141,7 @@ const I18N_EN={
 "导入文档":"Import document","新建一个空白脚本，从模板开始，或者把设计文档导入后自动转成对白和分支。":"Start a blank script, begin from a template, or import a design doc and turn it into dialogue and branches.","加粗":"Bold","斜体":"Italic","下划线":"Underline","台词":"Line","分支":"Branch","删除脚本":"Delete script","角色":"Character","新台词……":"New line…","分支 ▸ 选项 A → 结果":"Branch ▸ Option A → Result","分支 ▸ 选项 B → 结果":"Branch ▸ Option B → Result","删除后无法恢复。":"This can't be undone.","Script 已创建":"Script created","选一种开始方式。":"Choose how to start.","空白 Script":"Blank script","从零开始写对白和分支":"Write dialogue and branches from scratch","从模板开始":"Start from a template","对白、分支任务、战斗前对话、过场分镜":"Dialogue, branching quest, pre-battle, cutscene","从 Library 文档或粘贴文本，自动转换成台词":"From a Library document or pasted text, converted to lines","先给它起个名字。":"Give it a name.","未命名 Script":"Untitled script","选择模板":"Choose a template","模板只提供结构，内容都可以改。":"Templates only give structure — everything is editable.","用这个模板创建":"Create from this template","每行「角色：台词」会变成一句对白，其他行保留为说明。":"Each “Character: line” becomes dialogue; other lines stay as notes.","粘贴文本":"Paste text","从项目选择":"From project","项目里还没有可导入的文档，可以改用粘贴文本":"No documents to import yet — paste text instead","新脚本名称":"Script name","导入的脚本":"Imported script","转换并创建":"Convert and create","先粘贴一些文本":"Paste some text first","先选择一个文档":"Choose a document first","文档内容":"document contents","随机种子":"Random seed","✓ 已保存到 Resource › Maps":"✓ Saved to Resource › Maps","地图已生成":"Map generated",
 "已基于 Version 1 创建草稿":"Draft created from Version 1","16-bit 俯视像素风，明亮、温暖、可读性优先。":"16-bit top-down pixel art — bright, warm, readability first.","16 × 16 px 基础网格，角色 16 × 24 px；不使用透视倾斜，阴影统一朝右下。":"16 × 16 px base grid, characters 16 × 24 px; no perspective tilt, shadows fall bottom-right.","评估阶段（EDD）用这些规则打分。":"The evaluation stage (EDD) scores against these rules.","启用的角色必须设置属性（Element）":"Enabled characters must have an element","同等级下任意 1v1 胜率应在 25%–75% 之间":"Any 1v1 win rate at equal level should be 25%–75%","每个属性至少有 2 只启用的角色":"Each element has at least 2 enabled characters","地图主路径从入口到出口不能被水或建筑阻断":"A map's main path from entrance to exit can't be blocked by water or buildings","对白每条不超过 40 个字":"Each dialogue line is at most 40 characters","运行评估":"Run evaluation","· 草稿 · 刚刚":"· Draft · Just now","暂无引用资料。可以把 GDD 或参考图加为来源。":"No sources yet. Add a GDD or reference images as sources.","已关联项目：":"Linked projects: ","编辑系统信息（演示）":"Edit system info (demo)","已开始 Version 2 迭代":"Started iterating on Version 2","去 Library 修复":"Fix in Library","建好了一张角色数值表，字段可以直接导入 Simulator 做对战模拟。":"Built a character stat table — its fields import straight into Simulator for battle sims.","像素农场物语":"Pixel Farm Story","妈妈：出门前记得带上跑鞋！":"Mom: Don't forget your running shoes!","博士：选一只作为你的第一个伙伴吧。":"Professor: Pick one as your first partner.","旁白：草丛里传来沙沙声。":"Narrator: Something rustles in the grass.","一个治愈系的像素农场，玩家种菜、养动物，还能在小镇开餐厅":"A cozy pixel farm where players grow crops, raise animals and run a restaurant in town",
 "条记录":"records","已用":"used","张数据表 ·":"tables ·","张地图 ·":"maps ·","个脚本 ·":"scripts ·","个模拟器 ·":"simulators ·","段对话":"chats","个问题":"issues","得分":"Score","胜者：":"Winner: ",
-"已删除":"Deleted","记录详情 ":"Record details","语言":"Language","账户、额度和存储，对所有项目生效。":"Account, credits and storage \u2014 applies to every project.","额度":"Credits","邮箱":"Email","数据":"Data","外观":"Appearance","用于登录和找回账户的身份信息。":"The identity used to sign in and recover your account.","头像与名称":"Avatar & name","全账户共享的 AI 用量配额。":"Account-wide AI usage allocation.","已分配":"Allocated","已使用":"Used","剩余":"Remaining","总空间":"Allowance","各项目内容占用的空间。":"Content stored by your projects.","我的项目":"My projects","与我共享":"Shared with me","不计入你的存储":"Excluded from your allowance","搜索文件夹、数据表、文档、资源":"Search folders, tables, documents, assets","排序":"Sort items","大小：从大到小":"Size: largest first","大小：从小到大":"Size: smallest first","名称：A 到 Z":"Name: A to Z","名称：Z 到 A":"Name: Z to A","创建时间：从新到旧":"Created: newest first","创建时间：从旧到新":"Created: oldest first","上一页":"Previous page","下一页":"Next page","没有匹配的内容":"No matching items","这个项目还没有内容":"This project has no content yet","账户邮箱目前为只读。":"Your account email is currently read-only.","当前邮箱":"Current email","语言、主题和左栏 AI 插画。":"Language, theme and the sidebar AI illustration.","本地演示数据。":"Local demo data.","剩余额度不足 20%。":"Less than 20% of credits left.","媒体":"Media","内容":"Content","夜深了":"Late night","早上好":"Good morning","中午好":"Good afternoon","下午好":"Good afternoon","晚上好":"Good evening","试试这些":"Try these","上传文件":"Upload a file","提示词与附件":"Prompts & attachments","个人资料":"Profile","帮助":"Help","查看所有套餐":"View all plans","团队 · 标准席位":"Team · Standard seat","个人":"Personal","切换到个人工作区：此 demo 暂未开放":"Switching to the personal workspace isn't available in this demo","Plan details":"Plan details","设计文档":"Design document"
+"已删除":"Deleted","记录详情 ":"Record details","语言":"Language","收起侧栏":"Hide sidebar","展开侧栏":"Show sidebar","隐藏对话，展开画布":"Hide chat and expand canvas","隐藏对话":"Hide chat","显示 Agent 对话":"Show Agent chat","显示对话":"Show chat","已收起所有面板，再点 Logo 展开":"All panels hidden \u2014 click the logo to restore","账户、额度和存储，对所有项目生效。":"Account, credits and storage \u2014 applies to every project.","额度":"Credits","邮箱":"Email","数据":"Data","外观":"Appearance","用于登录和找回账户的身份信息。":"The identity used to sign in and recover your account.","头像与名称":"Avatar & name","全账户共享的 AI 用量配额。":"Account-wide AI usage allocation.","已分配":"Allocated","已使用":"Used","剩余":"Remaining","总空间":"Allowance","各项目内容占用的空间。":"Content stored by your projects.","我的项目":"My projects","与我共享":"Shared with me","不计入你的存储":"Excluded from your allowance","搜索文件夹、数据表、文档、资源":"Search folders, tables, documents, assets","排序":"Sort items","大小：从大到小":"Size: largest first","大小：从小到大":"Size: smallest first","名称：A 到 Z":"Name: A to Z","名称：Z 到 A":"Name: Z to A","创建时间：从新到旧":"Created: newest first","创建时间：从旧到新":"Created: oldest first","上一页":"Previous page","下一页":"Next page","没有匹配的内容":"No matching items","这个项目还没有内容":"This project has no content yet","账户邮箱目前为只读。":"Your account email is currently read-only.","当前邮箱":"Current email","语言、主题和左栏 AI 插画。":"Language, theme and the sidebar AI illustration.","本地演示数据。":"Local demo data.","剩余额度不足 20%。":"Less than 20% of credits left.","媒体":"Media","内容":"Content","夜深了":"Late night","早上好":"Good morning","中午好":"Good afternoon","下午好":"Good afternoon","晚上好":"Good evening","试试这些":"Try these","上传文件":"Upload a file","提示词与附件":"Prompts & attachments","个人资料":"Profile","帮助":"Help","查看所有套餐":"View all plans","团队 · 标准席位":"Team · Standard seat","个人":"Personal","切换到个人工作区：此 demo 暂未开放":"Switching to the personal workspace isn't available in this demo","Plan details":"Plan details","设计文档":"Design document"
 };
 
 /* ================= i18n: Chinese ⇄ English (display layer) ================= */

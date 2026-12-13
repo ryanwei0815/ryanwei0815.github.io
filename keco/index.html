@@ -1027,6 +1027,13 @@ html[lang="en"] .hhero h1{letter-spacing:-.02em}
 @media (max-width:860px){.tgl-side{display:none}.app.noside2 .side{display:flex}}
 .top>*{flex-shrink:0}.top .search{flex:1 1 120px;min-width:0}.top .search input{min-width:0;width:100%}.top .crumb{flex-shrink:1;min-width:0;overflow:hidden}
 @media (min-width:861px) and (max-width:1320px){.app.agopen:not(.noside2) .top .search{display:none}}
+.top .btn{height:32px;padding:0 12px;border-radius:var(--r2);font-size:13px;font-weight:500;gap:6px}
+.top .btn svg.i{width:15px;height:15px}
+.top .ib,.top .av{width:32px;height:32px}
+.top .ib{border-radius:var(--r2)}
+.top .ib.agbtn{border:1px solid var(--line2);color:var(--tx2)}.top .ib.agbtn:hover{background:var(--bg3);color:var(--tx)}
+.top .av{font-size:13px;margin-left:2px}
+@media (max-width:860px){.top .btn{padding:0 10px}}
 </style>
 </head>
 <body>
@@ -1388,11 +1395,11 @@ function openShare(name){if(!SHARE)SHARE={access:'org',people:[{n:'kao kao',e:'k
 function renderTop(){
   const t=$('#top');const v=st.view;t.style.display='';
   const P=`<span>${esc(curProj().name)}</span>/ `;let crumb='',right='';
-  const shareName=v==='script'?(D.doclist.find(d=>d.k===st.doc)||{n:'Script'}).n:(LIB(st.lib)||{name:curProj().name}).name;const share=`<button class="btn pri" id="shareBtn">Share</button>`;
-  if(v==='home'){crumb=P+'<b>Agent</b>';right=`${D.agent.length?`<button class="btn out sm" id="hClear">${ic('plus')}新对话</button>`:''}`}
+  const shareName=v==='script'?(D.doclist.find(d=>d.k===st.doc)||{n:'Script'}).n:(LIB(st.lib)||{name:curProj().name}).name;const share=`<button class="btn pri" id="shareBtn">${ic('users')}<span class="hide-m">分享</span></button>`;
+  if(v==='home'){crumb=P+'<b>Agent</b>';right=''}
   if(v==='learn')crumb='<b>Help Center</b>';
   if(v==='library'){const l=LIB(st.lib);crumb=P+(l?(l.folder?`<span>${esc(l.folder)}</span>/ `:'')+`<b>${esc(l.name)}</b>`:`<b>${st.lib==='settings'?'项目设置':'Recent'}</b>`);right=st.lib==='settings'?'':share}
-  if(v==='assets'){crumb=P+`<b>Resource</b>`+(st.art!=='All assets'?` / <b>${st.art}</b>`:'');right=`<button class="btn out" onclick="toast('上传：此 demo 暂未开放')">${ic('up')}<span class="hide-m">Upload</span></button><button class="btn soft" onclick="agentPrefill('生成一张')">${ic('plus')}Create</button>`}
+  if(v==='assets'){crumb=P+`<b>Resource</b>`+(st.art!=='All assets'?` / <b>${st.art}</b>`:'');right=`<button class="btn out" onclick="toast('上传：此 demo 暂未开放')">${ic('up')}<span class="hide-m">上传</span></button>`}
   if(v==='simulator')crumb=P+`<b>${st.simMode==='import'?'新建模拟器':st.simMode?esc((D.sims.find(x=>x.id===st.simMode)||{}).name||''):'Simulator'}</b>`;
   if(v==='script'){crumb=P+`<b>${esc((D.doclist.find(d=>d.k===st.doc)||{n:'Script'}).n)}</b>`;right=D.doclist.length?share:''}
   if(v==='map'){const m=st.map&&D.maps.find(x=>x.id===st.map);crumb=P+`<b>Map</b>`+(m?` / <b>${esc(m.name)}</b>`:'')}
@@ -2121,7 +2128,7 @@ const CAPS={
  'cap-1185-c':['script',null,()=>openNewScript('import')]
 };
 const I18N_EN={
-"已修改":"Edited","主导航":"Main navigation","收起 / 展开两侧面板":"Collapse / expand side panels","收起或展开两侧面板":"Collapse or expand side panels","新建":"New","全局设置：账户、存储、套餐、外观":"Global settings: account, storage, plan, appearance","展开 Agent 面板":"Open Agent panel","打开 Agent":"Open Agent","Agent 面板":"Agent panel","在「":"Chat in “","」里对话，产出物自动归档。":"” — outputs are filed automatically.","收起面板":"Close panel","新对话":"New chat","历史对话":"Chat history","让 Agent 生成地图、GDD、脚本或数据表…":"Ask Agent for a map, GDD, script or table…","发送":"Send",
+"已修改":"Edited","主导航":"Main navigation","收起 / 展开两侧面板":"Collapse / expand side panels","收起或展开两侧面板":"Collapse or expand side panels","新建":"New","分享":"Share","上传":"Upload","全局设置：账户、存储、套餐、外观":"Global settings: account, storage, plan, appearance","展开 Agent 面板":"Open Agent panel","打开 Agent":"Open Agent","Agent 面板":"Agent panel","在「":"Chat in “","」里对话，产出物自动归档。":"” — outputs are filed automatically.","收起面板":"Close panel","新对话":"New chat","历史对话":"Chat history","让 Agent 生成地图、GDD、脚本或数据表…":"Ask Agent for a map, GDD, script or table…","发送":"Send",
 "水系":"Water","火系":"Fire","草系":"Grass","电系":"Electric","超能":"Psychic","幽灵":"Ghost","普通":"Normal",
 "龙与地下城":"Dungeons & Dragons","跑团式冒险、骰子检定、职业与阵营":"Tabletop-style adventure, dice checks, classes and alignment","角色扮演":"RPG","回合制":"Turn-based","剧情向":"Story-driven","剧情叙事":"Narrative","战斗数值":"Combat balance","角色养成":"Character growth","奇幻":"Fantasy","地牢探索":"Dungeon crawl","回合制 RPG":"Turn-based RPG","收集、养成、回合战斗":"Collect, train, turn-based battles","收集养成":"Collect & train","像素风":"Pixel art","农场经营":"Farming sim","种植、动物、小镇社交":"Crops, animals, small-town life","模拟经营":"Simulation","种植":"Farming","经营循环":"Economy loop","美术风格":"Art style","休闲":"Casual","横版射击":"Side-scrolling shooter","关卡、Boss、武器升级":"Levels, bosses, weapon upgrades","动作":"Action","关卡设计":"Level design","关卡制":"Level-based","街机":"Arcade","即时战斗":"Real-time combat","开放世界":"Open world","平台跳跃":"Platformer","格斗":"Fighting","策略":"Strategy","塔防":"Tower defense","卡牌":"Card game","战棋":"Tactics","经营餐厅":"Restaurant","城市建造":"City building","养成":"Raising","休闲益智":"Casual puzzle","三消":"Match-3","解谜":"Puzzle","放置":"Idle","派对":"Party","手绘":"Hand-drawn","低多边形":"Low poly","卡通":"Cartoon",
 "KK农场":"KK Farm","皮卡丘":"Pikachu","电光一闪":"Quick Attack","十万伏特":"Thunderbolt","铁尾":"Iron Tail","古月鸟":"Guyue Bird","啄":"Peck","起风":"Gust","杰尼龟":"Squirtle","普通攻击":"Basic Attack","超音波":"Supersonic","喷火龙":"Charizard","喷射火焰":"Flamethrower","龙爪":"Dragon Claw","水箭龟":"Blastoise","超梦":"Mewtwo","耿鬼":"Gengar","暴鲤龙":"Gyarados","沙奈朵":"Gardevoir","小火龙":"Charmander","小智":"Ash","真新镇":"Pallet Town","小霞":"Misty","华蓝市":"Cerulean City","宝石海星":"Starmie","小刚":"Brock","深灰市":"Pewter City","大岩蛇":"Onix","水枪":"Water Gun","伤药":"Potion","回复 20 HP":"Restores 20 HP","精灵球":"Poké Ball","捕捉":"Catch","解毒药":"Antidote","解除中毒":"Cures poison","火花":"Ember",

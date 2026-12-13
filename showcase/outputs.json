@@ -1,5 +1,15 @@
 [
   {
+    "slug": "star-1",
+    "label": "RUN 015 · STAR-1",
+    "type": "case-study",
+    "products": [
+      "case-factory-pro"
+    ],
+    "provenance": "new-sample",
+    "published": "2026-12-13"
+  },
+  {
     "slug": "trait-brand-extension",
     "label": "RUN 014 · TRAIT EXTENSION",
     "type": "case-study",

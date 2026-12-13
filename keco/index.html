@@ -937,12 +937,94 @@ button.av:hover{box-shadow:0 0 0 3px var(--acbg)}
 .langbtn:hover{color:var(--tx)}
 @media (max-width:860px){.langbtn{padding:0;width:40px;justify-content:center;border-color:transparent}}
 html[lang="en"] .hhero h1{letter-spacing:-.02em}
+.acctm{min-width:268px;padding:2px}
+.acctm .am-mail{padding:8px 10px 6px;font-size:13px;color:var(--tx3)}
+.acctm .am-ws{display:flex;align-items:center;gap:8px;width:100%;text-align:left;padding:7px 10px;border-radius:8px}
+.acctm .am-ws b{display:block;font-size:14px;font-weight:500}
+.acctm .am-ws small{display:block;font-size:12.5px;color:var(--tx3)}
+.acctm .am-ws>span{flex:1;min-width:0}
+.acctm .am-ck{width:18px;height:18px;color:var(--ac);stroke-width:2.2}
+.acctm button{min-height:38px}
+.acctm button svg.i{width:18px;height:18px;color:var(--tx2)}
+.acctm .sp{flex:1;text-align:left}
+.acctm kbd{font:inherit;font-size:12px;color:var(--tx3)}
+.acctm .sub-chev{width:15px!important;height:15px!important;color:var(--tx3)!important}
+.acctm .mr{margin-left:0}
+.msub-back{display:flex;align-items:center;gap:8px;width:100%;padding:8px 10px;border-radius:8px;font-weight:600;font-size:14px}
+.msub-back:hover{background:var(--bg3)}
+.hwrap.hempty{justify-content:center;max-width:720px;padding-top:24px;padding-bottom:6vh;min-height:calc(100vh - 53px)}
+.hempty .thread:empty{display:none}
+.hhero2{display:flex;align-items:center;justify-content:center;gap:12px;margin:0 0 26px}
+.hhero2 .hmark{color:var(--ac);display:grid;place-items:center}
+.hhero2 .hmark svg{width:34px;height:34px;fill:var(--ac);stroke:none}
+.hhero2 h1{margin:0;font-size:clamp(28px,3.6vw,40px);font-weight:600;letter-spacing:-.02em}
+.hbox{border:1px solid var(--line2);border-radius:20px;background:var(--card);padding:14px 14px 10px 18px;box-shadow:0 2px 10px rgba(20,26,38,.05);transition:border-color .15s,box-shadow .15s}
+.hbox:focus-within{border-color:color-mix(in srgb,var(--ac) 45%,var(--line2));box-shadow:0 4px 18px rgba(20,26,38,.08)}
+.home .thread+.hbox{position:sticky;bottom:12px}
+.hbox textarea{width:100%;border:0;outline:none;background:none;resize:none;font-size:16px;line-height:1.5;min-height:28px;max-height:200px;padding:2px 0;color:var(--tx)}
+.hbar{display:flex;align-items:center;gap:8px;margin-top:8px}
+.hplus{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;color:var(--tx2)}
+.hplus:hover{background:var(--bg3);color:var(--tx)}
+.hbox .send{width:34px;height:34px;border-radius:10px}
+.hmeta{display:flex;align-items:center;padding:10px 6px 0;font-size:14px;color:var(--tx2)}
+.hproj{display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border-radius:8px;font-weight:500;color:var(--tx)}
+.hproj svg.i{width:15px;height:15px;color:var(--tx3)}
+.hproj:hover{background:var(--bg3)}
+.hmodel{color:var(--tx3);font-size:13px}
+.hempty .kits{margin-top:48px}
+@media (max-width:860px){.hwrap.hempty{justify-content:flex-start;padding-top:8vh;min-height:0}.hhero2 h1{font-size:26px}.hhero2 .hmark svg{width:26px;height:26px}.hempty .kits{margin-top:28px}}
+.mdl.acmdl{width:min(1000px,100%);height:min(88vh,720px)}
+.acmdl .acwrap{grid-template-columns:184px 1fr;min-height:0}
+.acmdl .acnav button{display:flex;align-items:center;gap:10px}.acmdl .acnav svg.i{width:16px;height:16px}
+.acmdl .acbody{padding:4px 28px 28px}
+.acpage .acs{display:none;border-top:0}.acpage .acs.cur{display:block}
+.acpage{width:100%}
+.acp-h h1{margin:0 0 6px;font-size:28px;font-weight:700;letter-spacing:-.02em}.acp-h p{margin:0 0 8px;color:var(--tx2);font-size:14px}
+.acs{border-top:1px solid var(--line);padding:28px 0 8px;scroll-margin-top:12px}
+.acs-h{display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
+.acs-i{width:36px;height:36px;border-radius:10px;background:var(--acbg);color:var(--ac);display:grid;place-items:center;flex:none}
+.acs-h h3{margin:0 0 2px;font-size:17px}.acs-h p{margin:0;color:var(--tx2);font-size:14px}
+.stat3{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat3>div{padding:16px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:8px}.stat3>div:first-child{border-left:0}
+.stat3 span{font-size:13px;color:var(--tx2)}.stat3 b{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
+.stat3 .hi{background:var(--acbg)}.stat3 .hi span,.stat3 .hi b{color:var(--ac)}
+.acs-note{font-size:13px;color:var(--tx2);margin:12px 0 0}.acs-warn{font-size:13px;color:#a86a00;margin:8px 0 0}
+[data-theme=dark] .acs-warn{color:#f0b54a}
+.acbar{display:flex;align-items:center;gap:12px;margin-top:20px}.acbar .usage{flex:1;height:8px}.acbar span{font-size:12px;color:var(--tx2);white-space:nowrap}
+.lnk{color:var(--ac);font-size:13px;padding:0}.lnk:hover{text-decoration:underline}
+.kv{display:flex;align-items:center;gap:16px;padding:14px 0;border-top:1px solid var(--line)}.acs-h+.kv{border-top:0}
+.kv .k{width:120px;flex:none;font-size:14px;color:var(--tx2)}.kv .v{flex:1;display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.kv .acc .av{flex:none}.muted{font-size:13px;color:var(--tx2)}
+.pbrowse{display:grid;grid-template-columns:240px 1fr;border:1px solid var(--line);border-radius:14px;margin:20px 0 8px;overflow:hidden;min-height:360px}
+.pbrowse aside{background:var(--bg2);border-right:1px solid var(--line);padding:16px 12px;display:flex;flex-direction:column;gap:2px}
+.pb-t{font-size:13px;font-weight:600;padding:0 8px 6px}.pb-s{font-size:12px;color:var(--tx3);padding:0 8px}
+.pbrowse aside button{text-align:left;padding:9px 10px;border-radius:10px;border:1px solid transparent;display:flex;flex-direction:column;gap:2px}
+.pbrowse aside button b{font-size:14px;font-weight:600}.pbrowse aside button small{font-size:12px;color:var(--tx2)}
+.pbrowse aside button:hover{background:var(--bg3)}.pbrowse aside button.on{background:var(--acbg);border-color:color-mix(in srgb,var(--ac) 35%,transparent)}
+.pb-main{padding:16px 18px;display:flex;flex-direction:column;min-width:0}.pb-bar{display:flex;font-size:14px;margin-bottom:12px}
+.pb-tools{display:flex;gap:12px;align-items:flex-end;padding-bottom:12px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.pb-q{flex:1;min-width:180px;display:flex;align-items:center;gap:8px;border:1px solid var(--line2);border-radius:10px;padding:0 10px;height:36px;background:var(--card)}
+.pb-q svg{width:15px;height:15px;color:var(--tx3)}.pb-q input{flex:1;border:0;outline:none;background:none;font-size:13px;min-width:0;color:var(--tx)}
+.pb-q:focus-within{border-color:var(--ac)}
+.pb-sort{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--tx2)}.pb-sort select{height:36px;border:1px solid var(--line2);border-radius:10px;padding:0 10px;background:var(--card);color:var(--tx);font-size:13px}
+.pb-list{flex:1}.pb-row{display:flex;align-items:center;gap:12px;padding:10px 4px;border-bottom:1px solid var(--line)}
+.pb-i{width:32px;height:32px;border-radius:8px;background:var(--acbg);color:var(--ac);display:grid;place-items:center;flex:none}.pb-i svg{width:16px;height:16px}
+.pb-row b{display:block;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pb-row small{font-size:12px;color:var(--tx2)}
+.pb-sz{font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}.pb-empty{padding:40px 0;text-align:center;color:var(--tx3);font-size:13px}
+.pb-foot{display:flex;align-items:center;gap:8px;padding-top:12px;font-size:13px;color:var(--tx2)}
+.pb-clean{display:flex;align-items:center;gap:10px;justify-content:space-between;margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--bg2);font-size:13px;color:var(--tx2)}
+#setBtn.on{color:var(--ac)}#setBtn.on .ic{background:var(--acbg)}
+@media (max-width:860px){.mdl.acmdl{height:auto}.acmdl .acwrap{grid-template-columns:1fr}.acmdl .acnav{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line)}.acmdl .acnav button{flex:none}.acmdl .acbody{padding:4px 16px 20px}.stat3 b{font-size:18px}.stat3>div{padding:12px}.pbrowse{grid-template-columns:1fr}.pbrowse aside{border-right:0;border-bottom:1px solid var(--line);flex-direction:row;overflow-x:auto;gap:6px}.pbrowse aside button{flex:none}.pb-t,.pb-s{display:none}.kv{flex-wrap:wrap;gap:8px}.kv .k{width:100%}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9M12 3C9.5 5.6 8.2 8.6 8.2 12s1.3 6.4 3.8 9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1.4-3.6 4.3-5.5 7.5-5.5s6.1 1.9 7.5 5.5"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 19.5c1-3 3.5-4.7 6.5-4.7s5.5 1.7 6.5 4.7M15.5 5.2a3.5 3.5 0 0 1 0 6.6M17.5 14.9c2 .6 3.4 2.2 4 4.6"/></symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24"><path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4M10 16l-4-4 4-4M6 12h10"/></symbol>
     <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.6 2.3c-.7.3-1.2 1-1.2 1.7v.4M12 17h.01"/></symbol>
     <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H3zM21 5h-6a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h7z"/></symbol>
     <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></symbol>
@@ -1170,7 +1252,7 @@ $('#scrim').onclick=closeSide;
 
 /* ---------- menus & modals ---------- */
 function closeMenus(){$$('.pop').forEach(m=>m.remove())}
-document.addEventListener('click',e=>{if(!e.target.closest('.pop,[data-projmenu],[data-slot],[data-acct],#topNew,#langBtn'))closeMenus()});
+document.addEventListener('click',e=>{if(!e.target.closest('.pop,[data-projmenu],[data-slot],[data-acct],#topNew,#langBtn,#hPlus'))closeMenus()});
 function popMenu(anchor,html,minW=220){closeMenus();const r=anchor.getBoundingClientRect();const m=document.createElement('div');m.className='menu pop';const w=Math.max(r.width,minW);m.style.cssText=`position:fixed;left:${Math.min(r.left,innerWidth-w-8)}px;top:${r.bottom+6}px;width:${w}px`;m.innerHTML=html;document.body.appendChild(m);return m}
 function projMenu(btn){const m=popMenu(btn,`<div class="mt">切换项目</div>${projects.map(p=>`<button data-p="${p.id}"><span style="width:14px;color:var(--ac)">${p.id===cur?'✓':''}</span>${esc(p.name)}</button>`).join('')}<div class="mdiv"></div><button class="new" data-newp>${ic('plus')}新建项目</button>`);
   m.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{closeMenus();switchProject(b.dataset.p)});
@@ -1291,7 +1373,7 @@ function renderTop(){
   const t=$('#top');const v=st.view;t.style.display='';
   const P=`<span>${esc(curProj().name)}</span>/ `;let crumb='',right='';
   const shareName=v==='script'?(D.doclist.find(d=>d.k===st.doc)||{n:'Script'}).n:(LIB(st.lib)||{name:curProj().name}).name;const share=`<button class="btn pri" id="shareBtn">Share</button>`;
-  if(v==='home'){crumb=P+'<b>Agent</b>';right=`<button class="btn out sm hide-m" id="hTour">产品导览</button>${D.agent.length?`<button class="btn out sm" id="hClear">${ic('plus')}新对话</button>`:''}`}
+  if(v==='home'){crumb=P+'<b>Agent</b>';right=`${D.agent.length?`<button class="btn out sm" id="hClear">${ic('plus')}新对话</button>`:''}`}
   if(v==='learn')crumb='<b>Help Center</b>';
   if(v==='library'){const l=LIB(st.lib);crumb=P+(l?(l.folder?`<span>${esc(l.folder)}</span>/ `:'')+`<b>${esc(l.name)}</b>`:`<b>${st.lib==='settings'?'项目设置':'Recent'}</b>`);right=st.lib==='settings'?'':share}
   if(v==='assets'){crumb=P+`<b>Resource</b>`+(st.art!=='All assets'?` / <b>${st.art}</b>`:'');right=`<button class="btn out" onclick="toast('上传：此 demo 暂未开放')">${ic('up')}<span class="hide-m">Upload</span></button><button class="btn soft" onclick="agentPrefill('生成一张')">${ic('plus')}Create</button>`}
@@ -1300,7 +1382,7 @@ function renderTop(){
   if(v==='map'){const m=st.map&&D.maps.find(x=>x.id===st.map);crumb=P+`<b>Map</b>`+(m?` / <b>${esc(m.name)}</b>`:'')}
   if(v==='system')crumb='<span>GDD</span>/ <b>kk test</b>';
   const back=st.fromAgent&&v!=='home'?`<button class="backchat" id="backChat" title="回到刚才的 Agent 对话">${ic('back')}回到对话</button>`:'';
-  t.innerHTML=`<button class="ib ham" id="ham" aria-label="打开侧栏">${ic('menu')}</button>${back}<span class="crumb">${crumb}</span><label class="search">${ic('search')}<input id="gsearch" placeholder="Search for..."></label><span class="sp"></span><button class="btn soft newbtn-top hide-m" id="topNew">${ic('plus')}新建</button>${right}<button class="ib langbtn" id="langBtn" title="Language / 语言" data-noi18n>${ic('globe')}<span class="hide-m">${LANG==='en'?'EN':'中文'}</span></button>${AGENT_VIEWS.includes(v)?`<button class="btn ${st.agentOpen?'soft on':'out'} agbtn" id="agBtn" title="${st.agentOpen?'收起':'打开'} Agent 面板" aria-pressed="${!!st.agentOpen}">${ic('ai')}<span class="hide-m">Agent</span></button>`:''}<button class="av" data-acct title="账户">1</button>`;
+  t.innerHTML=`<button class="ib ham" id="ham" aria-label="打开侧栏">${ic('menu')}</button>${back}<span class="crumb">${crumb}</span><label class="search">${ic('search')}<input id="gsearch" placeholder="Search for..."></label><span class="sp"></span><button class="btn soft newbtn-top hide-m" id="topNew">${ic('plus')}新建</button>${right}${AGENT_VIEWS.includes(v)?`<button class="btn ${st.agentOpen?'soft on':'out'} agbtn" id="agBtn" title="${st.agentOpen?'收起':'打开'} Agent 面板" aria-pressed="${!!st.agentOpen}">${ic('ai')}<span class="hide-m">Agent</span></button>`:''}<button class="av" data-acct title="账户">1</button>`;
   const agb=$('#agBtn');if(agb)agb.onclick=()=>{if(st.collapsed){st.collapsed=false;$('#app').classList.remove('collapsed')}st.dockTab='agent';setAgent(!st.agentOpen)};
   $('#ham').onclick=openSide;$('#topNew').onclick=e=>{e.stopPropagation();createMenu(e.currentTarget)};const sb=$('#shareBtn');if(sb)sb.onclick=()=>openShare(shareName);
   const bc=$('#backChat');if(bc)bc.onclick=()=>{if(st.fromAgent==='home'||!AGENT_VIEWS.includes(st.view)){go('home')}else{setAgent(true);st.dockTab='agent';st.panelHist=false;renderDock();$('#aIn').focus()}};
@@ -1396,24 +1478,27 @@ $('#aIn').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preve
 $('#aSend').onclick=()=>{agentSend($('#aIn').value);$('#aIn').value=''};
 
 /* ---------- home ---------- */
+function greet(){const h=new Date().getHours();return h<5?'夜深了':h<11?'早上好':h<14?'中午好':h<18?'下午好':'晚上好'}
 function renderHome(){
   if(st.view==='home'&&$('#top').dataset.v!=='home-'+D.agent.length){$('#top').dataset.v='home-'+D.agent.length;renderTop()}
   const v=$('#v-home');const empty=!D.agent.length;const draft=$('#hIn')?$('#hIn').value:'';
-  v.innerHTML=`<div class="hwrap">
-    ${empty?`<div class="hhero"><div class="orb">${ic('ai')}</div><h1>今天想做点什么？</h1><p>描述你想做的，产出会自动放进「${esc(curProj().name)}」</p></div>`:''}
+  v.innerHTML=`<div class="hwrap ${empty?'hempty':''}">
+    ${empty?`<div class="hhero2"><span class="hmark">${ic('ai')}</span><h1>${greet()}，kao kao</h1></div>`:''}
     <div class="thread" id="hThread">${threadHTML()}</div>
-    <div class="composer"><textarea id="hIn" rows="1" placeholder="例如：生成一张有池塘和小木屋的农场地图"></textarea><button class="send" id="hSend" aria-label="发送"><svg class="i"><use href="#i-send"/></svg></button></div>
-    <div class="sugs">${PROMPTS.map(p=>`<button class="sug" data-q="${esc(p.q)}" title="${esc(p.d)}">${ic(p.i)}${p.t}</button>`).join('')}</div>
-    <div class="canvasln">或者直接打开画布：<button data-g="library">Library</button><button data-g="map">Map</button><button data-g="script">Script</button><button data-g="learn">Help Center</button></div>
-    ${empty?kitsHTML():''}
+    <div class="hbox"><textarea id="hIn" rows="${empty?2:1}" placeholder="今天想做点什么？"></textarea>
+      <div class="hbar"><button class="hplus" id="hPlus" title="提示词与附件" aria-label="提示词与附件">${ic('plus')}</button><span class="sp"></span><button class="send" id="hSend" aria-label="发送"><svg class="i"><use href="#i-send"/></svg></button></div></div>
+    ${empty?`<div class="hmeta"><button class="hproj" data-projmenu>${ic('folder')}${esc(curProj().name)}${ic('down')}</button><span class="sp"></span><span class="hmodel">Keco Agent</span></div>`+kitsHTML():''}
   </div>`;
   const i=$('#hIn');i.value=draft;i.oninput=()=>autoGrow(i);
   i.onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();const q=i.value;i.value='';agentSend(q)}};
   $('#hSend').onclick=()=>{const q=i.value;i.value='';agentSend(q)};
-  bindThread(v);bindProj(v);v.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>go(b.dataset.g));bindKits(v);
+  $('#hPlus').onclick=e=>{e.stopPropagation();const m=popMenu(e.currentTarget,`<div class="mt">试试这些</div>${PROMPTS.map(p=>`<button data-q="${esc(p.q)}">${ic(p.i)}<span style="flex:1">${p.t}</span></button>`).join('')}<div class="mdiv"></div><button data-up>${ic('up')}<span style="flex:1">上传文件</span></button>`,260);
+    m.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{closeMenus();agentSend(b.dataset.q)});m.querySelector('[data-up]').onclick=()=>{closeMenus();toast('上传：此 demo 暂未开放')}};
+  bindThread(v);bindProj(v);bindKits(v);
     if(!empty)$('#body').scrollTop=1e6;
   if(!store.get('tourDone',false)&&!st.obShown){st.obShown=true;setTimeout(()=>{if(st.view==='home'&&!$('.ovl')&&!$('.boot'))tour(0)},1500)}
 }
+
 /* ---------- home: official templates / recent outputs (Claude「Recent artifacts」style) ---------- */
 const kitThumb=(kind,style,seed)=>`<div class="kth"><div class="kscr">${kind==='doc'?'<div class="kdoc"><i style="width:55%"></i><i></i><i style="width:82%"></i><i style="width:40%"></i><i style="width:70%"></i></div>':`<canvas width="240" height="150" data-ks="${style}" data-seed="${seed}"></canvas>`}</div></div>`;
 function kitItems(){if((st.homeTab||'tpl')==='tpl')return TEMPLATES.map(t=>({a:`data-kt="${t.id}"`,th:kitThumb('map',t.style,t.id.length*7),n:t.name,m:'官方'}));
@@ -1717,33 +1802,96 @@ function usage(){let gen=0,plans=0,libs=0,docs=0;
   return{gen,plans,seg,used:seg.reduce((a,b)=>a+b[1],0),cap:plan()==='pro'?20480:1024}}
 const usageBar=(U,h=10)=>`<div class="usage" style="height:${h}px">${U.seg.map(s=>`<i style="width:${s[1]/U.cap*100}%;background:${s[2]}"></i>`).join('')}</div>`;
 const themeSeg=()=>{const t=store.get('theme','system')||'system';return `<div class="seg mseg">${[['system','跟随系统'],['light','浅色'],['dark','深色']].map(([k,x])=>`<button data-th="${k}" class="${t===k?'on':''}">${x}</button>`).join('')}</div>`};
-function acctMenu(btn){const U=usage();
-  const m=popMenu(btn,`<div class="acct-h"><span class="av">1</span><div style="min-width:0"><b>kao kao</b><small>${plan()==='pro'?'Pro':'Free'} · 已用 ${U.used} MB / ${U.cap>1024?'20 GB':'1 GB'}</small></div></div><div style="padding:0 10px 10px">${usageBar(U,6)}</div><div class="mdiv"></div>
-    <button data-a="account">${ic('gear')}账户设置</button><button data-a="storage">${ic('layers')}存储<span class="mr">${U.used} MB</span></button><button data-a="plan">${ic('bolt')}套餐与升级<span class="mr">${planBadge()}</span></button>
-    <div class="mt" data-noi18n>${LANG==='en'?'Language':'语言'}</div><div style="padding:2px 6px 6px">${langSeg()}</div><div class="mt">外观</div><div style="padding:2px 6px 6px">${themeSeg()}</div><div class="mdiv"></div><button data-a="logout">${ic('back')}退出登录</button>`,268);
-  m.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{closeMenus();const a=b.dataset.a;if(a==='logout')return toast('已退出（演示）');openAccount(a)});
-  m.querySelectorAll('[data-th]').forEach(b=>b.onclick=e=>{e.stopPropagation();applyTheme(b.dataset.th);m.querySelectorAll('[data-th]').forEach(x=>x.classList.toggle('on',x===b))})}
+function acctMenu(btn,view='main'){
+  const chev=`<svg class="i sub-chev"><use href="#i-right"/></svg>`,back=`<button class="msub-back" data-v="main">${ic('back')}<span>__T__</span></button>`;
+  let html='';
+  if(view==='main')html=`<div class="am-mail">kao@keco.studio</div>
+    <button class="am-ws" data-ws="team"><span><b>Keco Studio</b><small>团队 · 标准席位</small></span><svg class="i am-ck"><use href="#i-check"/></svg></button>
+    <button class="am-ws" data-ws="personal"><span><b>个人</b><small>${plan()==='pro'?'Pro':'Free'}</small></span></button><div class="mdiv"></div>
+    <button data-a="account">${ic('gear')}<span class="sp">设置</span><kbd>⌘ ,</kbd></button>
+    <button data-a="profile">${ic('user')}<span class="sp">个人资料</span></button>
+    <button data-v="lang">${ic('globe')}<span class="sp">语言</span><span class="mr" data-noi18n>${LANG==='en'?'English':'简体中文'}</span>${chev}</button>
+    <button data-v="help">${ic('help')}<span class="sp">帮助</span>${chev}</button><div class="mdiv"></div>
+    <button data-a="plan">${ic('bolt')}<span class="sp">查看所有套餐</span></button>
+    <button data-a="invite">${ic('users')}<span class="sp">邀请成员</span></button><div class="mdiv"></div>
+    <button data-a="logout">${ic('logout')}<span class="sp">退出登录</span></button>`;
+  if(view==='lang')html=back.replace('__T__','语言')+`<div class="mdiv"></div><div data-noi18n>${[['zh','简体中文'],['en','English']].map(([k,t])=>`<button data-lang="${k}"><span class="sp">${t}</span>${LANG===k?`<svg class="i am-ck"><use href="#i-check"/></svg>`:''}</button>`).join('')}</div>`;
+  if(view==='help')html=back.replace('__T__','帮助')+`<div class="mdiv"></div><button data-a="helpcenter">${ic('help')}<span class="sp">Help Center</span></button><button data-a="tour">${ic('layers')}<span class="sp">产品导览</span></button>`;
+  closeMenus();const m=popMenu(btn,`<div class="acctm">${html}</div>`,280);
+  m.querySelectorAll('[data-v]').forEach(b=>b.onclick=e=>{e.stopPropagation();acctMenu(btn,b.dataset.v)});
+  m.querySelectorAll('[data-ws]').forEach(b=>b.onclick=e=>{e.stopPropagation();if(b.dataset.ws!=='team')toast('切换到个人工作区：此 demo 暂未开放')});
+  m.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{closeMenus();const a=b.dataset.a;
+    if(a==='logout')return toast('已退出（演示）');if(a==='invite')return openShare(curProj().name);if(a==='helpcenter')return go('learn');
+    if(a==='tour'){if(st.view!=='home'){go('home');setTimeout(()=>tour(0),300)}else tour(0);return}
+    openAccount(a==='profile'?'account':a)})}
 document.addEventListener('click',e=>{const a=e.target.closest('[data-acct]');if(a){e.stopPropagation();if($('.pop'))return closeMenus();acctMenu(a)}});
-const ACC_TABS=[['account','账户'],['storage','存储'],['plan','套餐'],['look','外观'],['data','数据']];
-function openAccount(tab='account'){const U=usage();let body='';
-  if(tab==='account')body=`<div class="srow"><div class="acc" style="flex:1"><span class="av">1</span><div><b>kao kao</b><small>${projects.length} 个项目的所有者</small></div></div>${planBadge()}</div>
-    <div class="srow"><span class="k">显示名称</span><div class="v"><input class="fin" value="kao kao"></div></div>
-    <div class="srow"><span class="k">登录方式</span><div class="v" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span style="font-size:13px;color:var(--tx2)">Google 账号</span><span class="sp"></span><button class="btn out sm" data-logout>退出登录</button></div></div>`;
-  if(tab==='storage')body=`<p class="d0">所有项目共用 ${U.cap>1024?'20 GB':'1 GB'}，已用 ${U.used} MB。地图图片占得最多。</p>${usageBar(U)}<div class="legend">${U.seg.map(s=>`<span><i style="background:${s[2]}"></i>${s[0]} ${s[1]} MB</span>`).join('')}</div>
-    <div class="srow" style="margin-top:12px"><span class="k">清理</span><div class="v" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><span style="font-size:13px;color:var(--tx2)">当前项目有 ${D.maps.filter(x=>!x.gen).length} 个未生成的地图计划</span><span class="sp"></span><button class="btn out sm" id="acClean" ${D.maps.some(x=>!x.gen)?'':'disabled'}>清理</button></div></div>`;
-  if(tab==='plan'){const pro=plan()==='pro';body=`<p class="d0">本月已生成 ${U.gen} / ${pro?500:20} 张地图。项目按账户计费，所有项目共享额度。</p><div class="plans" style="padding:8px 0 0"><div class="plan ${pro?'':'cur'}"><h4>Free ${pro?'':'<span class="badge">当前</span>'}</h4><span style="font-size:13px;color:var(--tx2)">个人试用</span><ul><li>1 GB 存储</li><li>3 个项目</li><li>每月 20 次地图生成</li></ul>${pro?`<button class="btn out sm" id="acDown">切回 Free（演示）</button>`:`<div class="usage"><i style="width:${Math.min(U.gen/20*100,100)}%;background:var(--ac)"></i></div><div class="meter">已用 ${U.gen} 次</div>`}</div>
-    <div class="plan pro"><h4>Pro ${pro?'<span class="badge">生效中</span>':''}</h4><span style="font-size:13px;color:var(--tx2)">小团队协作</span><ul><li>20 GB 存储</li><li>不限项目数</li><li>每月 500 次地图生成</li></ul>${pro?`<button class="btn out" id="acManage" style="width:100%;justify-content:center">管理订阅</button>`:`<button class="btn pri" id="acUp" style="width:100%;justify-content:center">升级到 Pro</button>`}</div></div>`}
-  if(tab==='look')body=`<div class="srow"><span class="k" data-noi18n>${LANG==='en'?'Language':'语言'}</span><div class="v">${langSeg()}</div></div><div class="srow"><span class="k">主题</span><div class="v">${themeSeg()}</div></div><div class="srow"><span class="k">AI 插画</span><div class="v"><div class="aipick">${Object.keys(AI_ART).map(k=>`<button data-ai="${k}" class="${aiArt()===k?'on':''}"><span class="aiart">${AI_ART[k]}</span>${AI_NAMES[k]}</button>`).join('')}</div><p class="d0" style="margin:8px 0 0">左栏 AI 插画位的候选版本，切换后直接在左栏对比。</p></div></div>`;
-  if(tab==='data')body=`<div class="srow"><span class="k">重置数据</span><div class="v" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><span style="font-size:13px;color:var(--tx2)">清空所有项目的本地演示数据，恢复初始状态</span><span class="sp"></span><button class="btn ghost-danger sm" id="acReset">重置</button></div></div>`;
-  const m=modal(`<div class="mh"><div style="flex:1"><h3>账户与偏好</h3><p>对所有项目生效</p></div><button class="ib" data-x>${ic('x')}</button></div><div class="acwrap"><nav class="acnav">${ACC_TABS.map(([k,t])=>`<button data-at="${k}" class="${tab===k?'on':''}">${t}</button>`).join('')}</nav><div class="acbody"><h4>${ACC_TABS.find(x=>x[0]===tab)[1]}</h4>${body}</div></div>`,'wide');
-  m.querySelector('[data-x]').onclick=closeModal;m.querySelectorAll('[data-at]').forEach(b=>b.onclick=()=>openAccount(b.dataset.at));
-  m.querySelectorAll('[data-th]').forEach(b=>b.onclick=()=>{applyTheme(b.dataset.th);openAccount('look')});
-  m.querySelectorAll('[data-ai]').forEach(b=>b.onclick=()=>{store.set('aiArt',b.dataset.ai);renderAiArt();openAccount('look')});
-  const lo=m.querySelector('[data-logout]');if(lo)lo.onclick=()=>toast('已退出（演示）');
-  const cl=$('#acClean');if(cl)cl.onclick=()=>{const n=D.maps.filter(x=>!x.gen).length;D.maps=D.maps.filter(x=>x.gen);save('maps');openAccount('storage');toast(`已清理 ${n} 个地图计划`)};
+document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key===','){e.preventDefault();closeMenus();openAccount('account')}});
+
+const ACC_SECS=[['account','账户','user'],['credits','额度','bolt'],['storage','存储','grid'],['email','邮箱','mail'],['look','外观','gear'],['data','数据','clock']];
+function openAccount(tab='account'){const mp={plan:'credits',profile:'account'};st.acTab=mp[tab]||tab;
+  const m=modal(`<div class="mh"><div style="flex:1"><h3>设置</h3><p>账户、额度和存储，对所有项目生效。</p></div><button class="ib" data-x>${ic('x')}</button></div><div class="acwrap"><nav class="acnav">${ACC_SECS.map(([k,t,i])=>`<button data-at="${k}" class="${st.acTab===k?'on':''}">${ic(i)}${t}</button>`).join('')}</nav><div class="acbody" id="acBody"></div></div>`,'acmdl');
+  m.querySelector('[data-x]').onclick=closeModal;m.querySelectorAll('[data-at]').forEach(b=>b.onclick=()=>{st.acTab=b.dataset.at;m.querySelectorAll('[data-at]').forEach(x=>x.classList.toggle('on',x===b));renderAcct();$('#acBody').scrollTop=0});renderAcct()}
+const fmtSize=mb=>mb>=1024?(mb/1024).toFixed(1)+' GB':mb>=1?(Math.round(mb*10)/10)+' MB':mb>0?Math.round(mb*1024)+' KB':'0 B';
+function projData(p){if(p.id===cur)return D;const def=p.id==='kk'?kkDefaults():emptyDefaults();const k=x=>p.id==='kk'?x:'p:'+p.id+':'+x;return{maps:store.get(k('maps'),def.maps),libs:store.get(k('libs'),def.libs),doclist:store.get(k('doclist'),def.doclist)}}
+function projItems(p){const d=projData(p),out=[];const day=(i,b)=>`${(b+i)%12+1}月${(i*7+b*3)%27+1}日`;
+  d.libs.forEach((l,i)=>out.push({n:l.name,t:l.type==='doc'?'文档':'数据表',i:l.type==='doc'?'doc':'table',d:day(i,6),o:i,mb:l.type==='doc'?2:3+(l.name.length%4)*.4,media:0}));
+  d.maps.forEach((m,i)=>out.push({n:m.name,t:m.gen?'地图':'地图计划',i:'map',d:day(i,9),o:20+i,mb:m.gen?38:.1,media:m.gen?1:0}));
+  d.doclist.forEach((x,i)=>out.push({n:x.n,t:'脚本',i:'chat',d:day(i,3),o:40+i,mb:1+(x.n.length%3)*.5,media:0}));return out}
+const ACS_SORT=[['size-d','大小：从大到小'],['size-a','大小：从小到大'],['name-a','名称：A 到 Z'],['name-d','名称：Z 到 A'],['new','创建时间：从新到旧'],['old','创建时间：从旧到新']];
+function credits(){const U=usage(),pro=plan()==='pro';const alloc=pro?5000:100,used=U.gen*5+D.agent.length*0.5+3.5;return{alloc,used,rem:Math.max(alloc-used,0),over:Math.max(used-alloc,0),pro}}
+const statRow=cells=>`<div class="stat3">${cells.map(([k,v],i)=>`<div class="${i===cells.length-1?'hi':''}"><span>${k}</span><b>${v}</b></div>`).join('')}</div>`;
+const acHead=(id,i,t,d,extra='')=>`<section class="acs" id="acs-${id}"><div class="acs-h"><span class="acs-i">${ic(i)}</span><div style="flex:1"><h3>${t}</h3><p>${d}</p></div>${extra}</div>`;
+function renderAcct(){const v=$('#acBody');if(!v)return;const U=usage(),C=credits(),P=projects;
+  if(!st.acProj||!P.find(x=>x.id===st.acProj))st.acProj=cur;st.acSort=st.acSort||'size-d';const q=(st.acQ||'').toLowerCase();
+  const tot=P.map(p=>{const it=projItems(p);return{p,it,mb:it.reduce((a,b)=>a+b.mb,0)}});const usedMb=tot.reduce((a,b)=>a+b.mb,0),media=tot.reduce((a,b)=>a+b.it.filter(x=>x.media).reduce((c,d)=>c+d.mb,0),0);
+  const cap=U.cap;const pct=Math.max(usedMb/cap*100,usedMb?1:0);
+  let items=(tot.find(x=>x.p.id===st.acProj)||tot[0]).it.filter(x=>!q||x.n.toLowerCase().includes(q));
+  const so={'size-d':(a,b)=>b.mb-a.mb,'size-a':(a,b)=>a.mb-b.mb,'name-a':(a,b)=>a.n.localeCompare(b.n),'name-d':(a,b)=>b.n.localeCompare(a.n),'new':(a,b)=>b.o-a.o,'old':(a,b)=>a.o-b.o}[st.acSort];items.sort(so);
+  const pg=st.acPg||0,per=6,pages=Math.max(1,Math.ceil(items.length/per));const shown=items.slice(pg*per,pg*per+per);
+  const n2=x=>Number.isInteger(x)?x:x.toFixed(1);
+  v.innerHTML=`<div class="acpage">
+    ${acHead('account','user','账户','用于登录和找回账户的身份信息。',`${planBadge()}`)}
+      <div class="kv"><span class="k">头像与名称</span><div class="v acc"><span class="av">1</span><input class="fin" value="kao kao" style="max-width:280px"></div></div>
+      <div class="kv"><span class="k">登录方式</span><div class="v"><span class="muted">Google 账号</span><span class="sp"></span><button class="btn out sm" data-logout>退出登录</button></div></div></section>
+    ${acHead('credits','bolt','额度','全账户共享的 AI 用量配额。',C.pro?`<button class="btn out sm" id="acManage">管理订阅</button>`:`<button class="btn pri sm" id="acUp">升级到 Pro</button>`)}
+      ${statRow([['已分配',n2(C.alloc)],['已使用',n2(C.used)],['剩余',n2(C.rem)]])}
+      <p class="acs-note">${C.pro?'Pro':'Free'} 套餐每月 ${C.alloc} 点 · 生成一张地图约 5 点 · 自 9月18日 起统计</p>
+      ${C.over?`<p class="acs-warn">额度已用完，超出 ${n2(C.over)} 点。</p>`:C.rem<C.alloc*.2?`<p class="acs-warn">剩余额度不足 20%。</p>`:''}
+      ${C.pro?`<p class="acs-note"><button class="lnk" id="acDown">切回 Free（演示）</button></p>`:''}</section>
+    ${acHead('storage','grid','存储','各项目内容占用的空间。')}
+      ${statRow([['已使用',fmtSize(usedMb)],['总空间',cap>1024?'20 GB':'1 GB'],['剩余',fmtSize(cap-usedMb)]])}
+      <div class="acbar"><div class="usage"><i style="width:${Math.min(pct,100)}%;background:var(--ac)"></i></div><span>已用 ${Math.round(usedMb/cap*100)}%</span></div>
+      <p class="acs-note">媒体 ${fmtSize(media)}　内容 ${fmtSize(usedMb-media)}</p>
+      <div class="pbrowse"><aside><div class="pb-t">我的项目</div>${tot.map(x=>`<button data-acp="${x.p.id}" class="${x.p.id===st.acProj?'on':''}"><b>${esc(x.p.name)}</b><small>${x.it.length} 项 · ${fmtSize(x.mb)}</small></button>`).join('')}
+          <div class="pb-t" style="margin-top:14px">与我共享</div><small class="pb-s">不计入你的存储</small></aside>
+        <div class="pb-main"><div class="pb-bar"><b>${esc((P.find(x=>x.id===st.acProj)||P[0]).name)}</b><span class="sp"></span></div>
+          <div class="pb-tools"><div class="pb-q">${ic('search')}<input id="acQ" placeholder="搜索文件夹、数据表、文档、资源" value="${esc(st.acQ||'')}"></div><label class="pb-sort"><span>排序</span><select id="acSort">${ACS_SORT.map(([k,t])=>`<option value="${k}" ${st.acSort===k?'selected':''}>${t}</option>`).join('')}</select></label></div>
+          <div class="pb-list">${shown.length?shown.map(x=>`<div class="pb-row"><span class="pb-i">${ic(x.i)}</span><div style="flex:1;min-width:0"><b>${esc(x.n)}</b><small>${x.t} · ${x.d}</small></div><span class="pb-sz">${fmtSize(x.mb)}</span></div>`).join(''):`<div class="pb-empty">${q?'没有匹配的内容':'这个项目还没有内容'}</div>`}</div>
+          <div class="pb-foot"><span>${items.length} 项</span><span class="sp"></span><button class="btn out sm" id="acPrev" ${pg>0?'':'disabled'}>上一页</button><button class="btn out sm" id="acNext" ${pg<pages-1?'':'disabled'}>下一页</button></div>
+          ${D.maps.some(x=>!x.gen)&&st.acProj===cur?`<div class="pb-clean"><span>当前项目有 ${D.maps.filter(x=>!x.gen).length} 个未生成的地图计划</span><button class="btn out sm" id="acClean">清理</button></div>`:''}</div></div></section>
+    ${acHead('email','mail','邮箱','账户邮箱目前为只读。')}
+      <div class="kv"><span class="k">当前邮箱</span><div class="v"><b>kao@keco.studio</b></div></div></section>
+    ${acHead('look','gear','外观','语言、主题和左栏 AI 插画。')}
+      <div class="kv"><span class="k" data-noi18n>${LANG==='en'?'Language':'语言'}</span><div class="v">${langSeg()}</div></div>
+      <div class="kv"><span class="k">主题</span><div class="v">${themeSeg()}</div></div>
+      <div class="kv"><span class="k">AI 插画</span><div class="v" style="display:block"><div class="aipick">${Object.keys(AI_ART).map(k=>`<button data-ai="${k}" class="${aiArt()===k?'on':''}"><span class="aiart">${AI_ART[k]}</span>${AI_NAMES[k]}</button>`).join('')}</div></div></div></section>
+    ${acHead('data','clock','数据','本地演示数据。')}
+      <div class="kv"><span class="k">重置数据</span><div class="v"><span class="muted">清空所有项目的本地演示数据，恢复初始状态</span><span class="sp"></span><button class="btn ghost-danger sm" id="acReset">重置</button></div></div></section>
+  </div>`;
+  v.querySelectorAll('.acs').forEach(e=>e.classList.toggle('cur',e.id==='acs-'+st.acTab));
+  const re=()=>{const y=v.scrollTop;renderAcct();v.scrollTop=y};
+  v.querySelectorAll('[data-acp]').forEach(b=>b.onclick=()=>{st.acProj=b.dataset.acp;st.acPg=0;re()});
+  const qi=$('#acQ');qi.oninput=()=>{st.acQ=qi.value;st.acPg=0;const pos=qi.selectionStart;re();const n=$('#acQ');n.focus();n.setSelectionRange(pos,pos)};
+  $('#acSort').onchange=e=>{st.acSort=e.target.value;st.acPg=0;re()};
+  $('#acPrev').onclick=()=>{st.acPg=pg-1;re()};$('#acNext').onclick=()=>{st.acPg=pg+1;re()};
+  v.querySelectorAll('[data-th]').forEach(b=>b.onclick=()=>{applyTheme(b.dataset.th);re()});
+  v.querySelectorAll('[data-ai]').forEach(b=>b.onclick=()=>{store.set('aiArt',b.dataset.ai);renderAiArt();re()});
+  const lo=v.querySelector('[data-logout]');if(lo)lo.onclick=()=>toast('已退出（演示）');
+  const cl=$('#acClean');if(cl)cl.onclick=()=>{const n=D.maps.filter(x=>!x.gen).length;D.maps=D.maps.filter(x=>x.gen);save('maps');re();toast(`已清理 ${n} 个地图计划`)};
   const up=$('#acUp');if(up)up.onclick=e=>{const b=e.currentTarget;b.classList.add('loading');b.textContent='正在打开支付页';setTimeout(()=>{store.set('plan','pro');paySuccess()},1400)};
-  const dn=$('#acDown');if(dn)dn.onclick=()=>{store.set('plan','free');openAccount('plan');toast('已切回 Free')};const mg=$('#acManage');if(mg)mg.onclick=()=>toast('订阅管理：此 demo 暂未开放');
-  const rs=$('#acReset');if(rs)rs.onclick=()=>{closeModal();confirmBox({title:'重置所有演示数据？',text:'所有项目、地图、脚本、表格和对话的修改都会清空，恢复到初始状态。',ok:'重置'},()=>{try{Object.keys(localStorage).filter(x=>x.startsWith('keco:')).forEach(x=>localStorage.removeItem(x))}catch(e){}location.hash='';location.reload()})}}
+  const dn=$('#acDown');if(dn)dn.onclick=()=>{store.set('plan','free');re();toast('已切回 Free')};const mg=$('#acManage');if(mg)mg.onclick=()=>toast('订阅管理：此 demo 暂未开放');
+  const rs=$('#acReset');if(rs)rs.onclick=()=>{closeModal();confirmBox({title:'重置所有演示数据？',text:'所有项目、地图、脚本、表格和对话的修改都会清空，恢复到初始状态。',ok:'重置'},()=>{try{Object.keys(localStorage).filter(x=>x.startsWith('keco:')).forEach(x=>localStorage.removeItem(x))}catch(e){}location.hash='';location.reload()})};
+}
 
 /* ================= Simulator ================= */
 const SLOTS=[['chars','Characters'],['skills','Skills'],['ccurve','Character curve'],['scurve','Skill curve']];
@@ -1922,7 +2070,7 @@ const CAPS={
  'cap-boot':['home',()=>capMsgs([]),()=>boot('正在载入「KK农场」…',0,true)],
  'cap-empty-noproject':['home',()=>capMsgs([]),()=>showNoProject()],
  'cap-empty-options':['simulator',capEmpty,()=>{startImport();$('[data-slot=chars]').click()}],
- 'cap-ai-art':['library',()=>{st.lib='settings'},()=>openAccount('look')],
+ 'cap-ai-art':['library',null,()=>openAccount('look')],'cap-settings':['library',null,()=>openAccount('account')],'cap-settings-credits':['library',null,()=>openAccount('credits')],
  'cap-share':['library',capTbl('pokemon'),()=>openShare('pokemon')],
  'cap-create-menu':['library',capTbl('pokemon'),()=>createMenu($('#topNew')||$('#mNew'))],
  'cap-new-table':['library',null,()=>newTable('character')],
@@ -1948,7 +2096,7 @@ const CAPS={
  'cap-1184-c':['home',()=>capMsgs(SAMPLE())],
  'cap-1184-d':['home',()=>capMsgs([]),()=>tour(2)],
  'cap-1181-menu':['library',()=>{st.lib='settings'},()=>acctMenu($('#top [data-acct]'))],
- 'cap-1181-account':['library',()=>{st.lib='settings'},()=>openAccount('storage')],
+ 'cap-1181-account':['library',null,()=>openAccount('storage')],
  'cap-agent-history':['library',()=>{capTbl('pokemon')();st.agentOpen=true;st.panelHist=true}],
  'cap-back-chat':['map',()=>{st.fromAgent='home';st.map=firstGen()}],
  'cap-1185-a':['script',null,()=>openNewScript()],
@@ -1976,7 +2124,7 @@ const I18N_EN={
 "导入文档":"Import document","新建一个空白脚本，从模板开始，或者把设计文档导入后自动转成对白和分支。":"Start a blank script, begin from a template, or import a design doc and turn it into dialogue and branches.","加粗":"Bold","斜体":"Italic","下划线":"Underline","台词":"Line","分支":"Branch","删除脚本":"Delete script","角色":"Character","新台词……":"New line…","分支 ▸ 选项 A → 结果":"Branch ▸ Option A → Result","分支 ▸ 选项 B → 结果":"Branch ▸ Option B → Result","删除后无法恢复。":"This can't be undone.","Script 已创建":"Script created","选一种开始方式。":"Choose how to start.","空白 Script":"Blank script","从零开始写对白和分支":"Write dialogue and branches from scratch","从模板开始":"Start from a template","对白、分支任务、战斗前对话、过场分镜":"Dialogue, branching quest, pre-battle, cutscene","从 Library 文档或粘贴文本，自动转换成台词":"From a Library document or pasted text, converted to lines","先给它起个名字。":"Give it a name.","未命名 Script":"Untitled script","选择模板":"Choose a template","模板只提供结构，内容都可以改。":"Templates only give structure — everything is editable.","用这个模板创建":"Create from this template","每行「角色：台词」会变成一句对白，其他行保留为说明。":"Each “Character: line” becomes dialogue; other lines stay as notes.","粘贴文本":"Paste text","从项目选择":"From project","项目里还没有可导入的文档，可以改用粘贴文本":"No documents to import yet — paste text instead","新脚本名称":"Script name","导入的脚本":"Imported script","转换并创建":"Convert and create","先粘贴一些文本":"Paste some text first","先选择一个文档":"Choose a document first","文档内容":"document contents","随机种子":"Random seed","✓ 已保存到 Resource › Maps":"✓ Saved to Resource › Maps","地图已生成":"Map generated",
 "已基于 Version 1 创建草稿":"Draft created from Version 1","16-bit 俯视像素风，明亮、温暖、可读性优先。":"16-bit top-down pixel art — bright, warm, readability first.","16 × 16 px 基础网格，角色 16 × 24 px；不使用透视倾斜，阴影统一朝右下。":"16 × 16 px base grid, characters 16 × 24 px; no perspective tilt, shadows fall bottom-right.","评估阶段（EDD）用这些规则打分。":"The evaluation stage (EDD) scores against these rules.","启用的角色必须设置属性（Element）":"Enabled characters must have an element","同等级下任意 1v1 胜率应在 25%–75% 之间":"Any 1v1 win rate at equal level should be 25%–75%","每个属性至少有 2 只启用的角色":"Each element has at least 2 enabled characters","地图主路径从入口到出口不能被水或建筑阻断":"A map's main path from entrance to exit can't be blocked by water or buildings","对白每条不超过 40 个字":"Each dialogue line is at most 40 characters","运行评估":"Run evaluation","· 草稿 · 刚刚":"· Draft · Just now","暂无引用资料。可以把 GDD 或参考图加为来源。":"No sources yet. Add a GDD or reference images as sources.","已关联项目：":"Linked projects: ","编辑系统信息（演示）":"Edit system info (demo)","已开始 Version 2 迭代":"Started iterating on Version 2","去 Library 修复":"Fix in Library","建好了一张角色数值表，字段可以直接导入 Simulator 做对战模拟。":"Built a character stat table — its fields import straight into Simulator for battle sims.","像素农场物语":"Pixel Farm Story","妈妈：出门前记得带上跑鞋！":"Mom: Don't forget your running shoes!","博士：选一只作为你的第一个伙伴吧。":"Professor: Pick one as your first partner.","旁白：草丛里传来沙沙声。":"Narrator: Something rustles in the grass.","一个治愈系的像素农场，玩家种菜、养动物，还能在小镇开餐厅":"A cozy pixel farm where players grow crops, raise animals and run a restaurant in town",
 "条记录":"records","已用":"used","张数据表 ·":"tables ·","张地图 ·":"maps ·","个脚本 ·":"scripts ·","个模拟器 ·":"simulators ·","段对话":"chats","个问题":"issues","得分":"Score","胜者：":"Winner: ",
-"已删除":"Deleted","记录详情 ":"Record details","语言":"Language","Plan details":"Plan details","设计文档":"Design document"
+"已删除":"Deleted","记录详情 ":"Record details","语言":"Language","账户、额度和存储，对所有项目生效。":"Account, credits and storage \u2014 applies to every project.","额度":"Credits","邮箱":"Email","数据":"Data","外观":"Appearance","用于登录和找回账户的身份信息。":"The identity used to sign in and recover your account.","头像与名称":"Avatar & name","全账户共享的 AI 用量配额。":"Account-wide AI usage allocation.","已分配":"Allocated","已使用":"Used","剩余":"Remaining","总空间":"Allowance","各项目内容占用的空间。":"Content stored by your projects.","我的项目":"My projects","与我共享":"Shared with me","不计入你的存储":"Excluded from your allowance","搜索文件夹、数据表、文档、资源":"Search folders, tables, documents, assets","排序":"Sort items","大小：从大到小":"Size: largest first","大小：从小到大":"Size: smallest first","名称：A 到 Z":"Name: A to Z","名称：Z 到 A":"Name: Z to A","创建时间：从新到旧":"Created: newest first","创建时间：从旧到新":"Created: oldest first","上一页":"Previous page","下一页":"Next page","没有匹配的内容":"No matching items","这个项目还没有内容":"This project has no content yet","账户邮箱目前为只读。":"Your account email is currently read-only.","当前邮箱":"Current email","语言、主题和左栏 AI 插画。":"Language, theme and the sidebar AI illustration.","本地演示数据。":"Local demo data.","剩余额度不足 20%。":"Less than 20% of credits left.","媒体":"Media","内容":"Content","夜深了":"Late night","早上好":"Good morning","中午好":"Good afternoon","下午好":"Good afternoon","晚上好":"Good evening","试试这些":"Try these","上传文件":"Upload a file","提示词与附件":"Prompts & attachments","个人资料":"Profile","帮助":"Help","查看所有套餐":"View all plans","团队 · 标准席位":"Team · Standard seat","个人":"Personal","切换到个人工作区：此 demo 暂未开放":"Switching to the personal workspace isn't available in this demo","Plan details":"Plan details","设计文档":"Design document"
 };
 
 /* ================= i18n: Chinese ⇄ English (display layer) ================= */
@@ -1986,6 +2134,13 @@ const MON=['','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov',
 const HAS_CJK=/[一-鿿]/;
 const q_=s=>`“${s}”`;
 const I18N_PAT=[
+ [/^(\d+) 项 · (.+)$/,m=>`${m[1]} item${m[1]==='1'?'':'s'} · ${m[2]}`],
+ [/^(\d+) 项$/,m=>`${m[1]} item${m[1]==='1'?'':'s'}`],
+ [/^(Free|Pro) 套餐每月 (\d+) 点 · 生成一张地图约 5 点 · 自 (.+) 起统计$/,m=>`${m[1]} plan: ${m[2]} credits / month · a map costs ~5 · usage tracked since ${T(m[3])}`],
+ [/^额度已用完，超出 (.+) 点。$/,m=>`Credit allocation exhausted. ${m[1]} credits over allocation.`],
+ [/^已用 (\d+)%$/,m=>`${m[1]}% used`],
+ [/^媒体 (.+)　内容 (.+)$/,m=>`Media ${m[1]}   Content ${m[2]}`],
+ [/^(数据表|文档|地图|地图计划|脚本) · (.+)$/,m=>`${({'数据表':'Table','文档':'Document','地图':'Map','地图计划':'Map plan','脚本':'Script'})[m[1]]} · ${T(m[2])}`],
  [/^正在载入「(.+)」…$/,m=>`Loading ${q_(T(m[1]))}…`],
  [/^已切换到「(.+)」$/,m=>`Switched to ${q_(T(m[1]))}`],
  [/^已创建文件夹「(.+)」$/,m=>`Folder ${q_(T(m[1]))} created`],

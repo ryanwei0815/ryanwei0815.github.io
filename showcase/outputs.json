@@ -1,5 +1,15 @@
 [
   {
+    "slug": "rakel-brand-board",
+    "label": "RUN 020 · RAKEL BRAND BOARD",
+    "type": "case-study",
+    "products": [
+      "brand-studio"
+    ],
+    "provenance": "new-sample",
+    "published": "2026-12-14"
+  },
+  {
     "slug": "drenn-brand-board",
     "label": "RUN 019 · DRENN BRAND BOARD",
     "type": "case-study",

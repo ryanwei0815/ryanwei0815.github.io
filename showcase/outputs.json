@@ -1,45 +1,5 @@
 [
   {
-    "slug": "rakel-brand-board",
-    "label": "RUN 020 · RAKEL BRAND BOARD",
-    "type": "case-study",
-    "products": [
-      "brand-studio"
-    ],
-    "provenance": "new-sample",
-    "published": "2026-12-14"
-  },
-  {
-    "slug": "drenn-brand-board",
-    "label": "RUN 019 · DRENN BRAND BOARD",
-    "type": "case-study",
-    "products": [
-      "brand-studio"
-    ],
-    "provenance": "new-sample",
-    "published": "2026-12-14"
-  },
-  {
-    "slug": "lumlot-brand-board",
-    "label": "RUN 018 · LUMLOT BRAND BOARD",
-    "type": "case-study",
-    "products": [
-      "brand-studio"
-    ],
-    "provenance": "new-sample",
-    "published": "2026-12-13"
-  },
-  {
-    "slug": "gob-brand-board",
-    "label": "RUN 017 · GOB BRAND BOARD",
-    "type": "case-study",
-    "products": [
-      "brand-studio"
-    ],
-    "provenance": "new-sample",
-    "published": "2026-12-13"
-  },
-  {
     "slug": "stomic-studios",
     "label": "RUN 016 · STOMIC STUDIOS",
     "type": "case-study",
@@ -58,16 +18,6 @@
     ],
     "provenance": "new-sample",
     "published": "2026-12-13"
-  },
-  {
-    "slug": "trait-brand-extension",
-    "label": "RUN 014 · TRAIT EXTENSION",
-    "type": "case-study",
-    "products": [
-      "brand-studio"
-    ],
-    "provenance": "new-sample",
-    "published": "2026-12-09"
   },
   {
     "slug": "dibs",

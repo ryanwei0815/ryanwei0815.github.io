@@ -1,0 +1,38 @@
+{
+  "cutoff": "2026-12-15T04:59:11.400Z",
+  "records": [
+    {
+      "run": "SITE RUN 001",
+      "title": "Maygrove 6.1 App Demo",
+      "url": "https://maybot-v6-mobile.ryanwei0815.chatgpt.site",
+      "siteIdHash": "fe443b661a3d9dbf695cfacecb0293e4af5625ac114439a10f107e3c577a6d5e",
+      "sourceSnapshotSha256": "dc51f4a57a94afd451aff5e28896055dd7b80b5415aea6e31b02c3bf39afc03b",
+      "cover": "001.png",
+      "preview": "001.webp",
+      "sha256": "94a1f7962efbd0fc625d0e6f6b27e3cefc0713ba028e03fd269654d288fb8076",
+      "status": "published-on-pages-deploy"
+    },
+    {
+      "run": "SITE RUN 002",
+      "title": "Aftertone — Listening Club",
+      "url": "https://aftertone-listening-club.ryanwei0815.chatgpt.site",
+      "siteIdHash": "e0573d2eac4a7328d8f102c207bf38c452097c65033c900ea5c0dc119b93895a",
+      "sourceSnapshotSha256": "5566ad2c8f298f1cde09f5c2ceb1f9288c38483efe9b8cdf428ac669de6b0d49",
+      "cover": "002.png",
+      "preview": "002.webp",
+      "sha256": "a1ea789c2074b3e6b7c8be89fda62d27a1bbaf76e34d2385b9fc3be15032d138",
+      "status": "published-on-pages-deploy"
+    },
+    {
+      "run": "SITE RUN 003",
+      "title": "ARKET Fashion — In Rotation · Independent Concept",
+      "url": "https://arket-in-rotation.ryanwei0815.chatgpt.site",
+      "siteIdHash": "eaefed58ae6a68ea089d20a84fc1bad3c673430e4732d91d6544a62ec03d9b45",
+      "sourceSnapshotSha256": "60c6eda0d161d7913ef464db339ba1e728d39ddeb3ac8b2b820dd5fe81918c67",
+      "cover": "003.png",
+      "preview": "003.webp",
+      "sha256": "3b8bf493128791032532a3f2adfd7e78a6bf8116c5913e02c50a41815e71a165",
+      "status": "published-on-pages-deploy"
+    }
+  ]
+}

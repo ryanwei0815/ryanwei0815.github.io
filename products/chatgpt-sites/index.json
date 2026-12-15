@@ -63,6 +63,138 @@
       "sha256": "9d5b376a8b5f34f632c1b5d8dfe6416942d349389a44a1aa8fb0f25bee4336f7",
       "previewSha256": "869ddf4c44e3a913df4e0a52fbc07ea5e2c3182fc7504a9df69e3beba34a0ce7",
       "status": "published-on-pages-deploy"
+    },
+    {
+      "run": "SITE RUN 007",
+      "title": "A little further — ChatGPT / Independent redesign",
+      "url": "https://a-little-further-concept.ryanwei0815.chatgpt.site",
+      "siteIdHash": "aa558bf36499f14310337314f8196ea1829abdbf56f3880b13cd1f38aeeae8af",
+      "sourceSnapshotSha256": "62bb6f98ae8cc3ec403d0e6f70798b2a9a528ddbb10c1eb954700b1ab8347add",
+      "cover": "007.png",
+      "preview": "007.webp",
+      "sha256": "7151b4d727854173717562d97899869bd9e2b9b1a1bb689411bfeee2d667837c",
+      "previewSha256": "c714eb2f925411e694a571745408deaa7e3ac5e7d676e6c7fb5bab84d31615af",
+      "status": "published-on-pages-deploy"
+    },
+    {
+      "run": "SITE RUN 008",
+      "title": "DAYPART — Prep once. Plate twice.",
+      "url": "https://daypart-prep-once-plate-twice.ryanwei0815.chatgpt.site",
+      "siteIdHash": "22300315f2320790296905e09fdf678365d991ede6dacbd8399f6d5d27f29ff4",
+      "sourceSnapshotSha256": "a274cb69f3f1284236bdd5a82ab4ada381cb8353e4c283f4252727a4d5e2c553",
+      "cover": "008.png",
+      "preview": "008.webp",
+      "sha256": "371b2acdf1fe5851b63c6b8f6e14893d45bf2c62a93e0984b7f7cf7674fcf7b5",
+      "previewSha256": "4c696faf4aa294b9faf1c9c3e680e9ff01a6a2bafe0612cc83169079cb978628",
+      "status": "published-on-pages-deploy"
+    },
+    {
+      "run": "SITE RUN 009",
+      "title": "Tesla — Between drives / Independent redesign",
+      "url": "https://tesla-between-drives.ryanwei0815.chatgpt.site",
+      "siteIdHash": "d0953ba8e25e5f714df10c1fdf68b5e1bd9739722026832ad4601f4b87c5c2e4",
+      "sourceSnapshotSha256": "e93e928e0543ab12c529f99fc598789bc60a9fa6d61e93802f358d1c2023ef93",
+      "cover": "009.png",
+      "preview": "009.webp",
+      "sha256": "99595ea95ce9ba66770cba31fe9e8986470d25849b72287f07cd00f053522fde",
+      "previewSha256": "e595abc969b4375b965fbac41f31b0da17018fab4bde8a1fd67eb49431bcfbfb",
+      "status": "published-on-pages-deploy"
+    },
+    {
+      "run": "SITE RUN 010",
+      "title": "REPFORM — Your next set, remembered",
+      "url": "https://repform-strength-journal.ryanwei0815.chatgpt.site",
+      "siteIdHash": "7ccb97c879a5056a841571f34ee0a3412c75d23b350788dbad517cf9ec84cb16",
+      "sourceSnapshotSha256": "f8eacb43a12456a379906507d603114a7035c5214a7307a14e425e4aa1db8def",
+      "cover": "010.png",
+      "preview": "010.webp",
+      "sha256": "867b7cac2d5aba6904470416734ea31ad31bc1bc66be8c220bd911489c45dee1",
+      "previewSha256": "d4ca66477e4805e67a17587ae565d1966bbd5adfb8db236a900ca0369320bf90",
+      "status": "published-on-pages-deploy"
+    },
+    {
+      "run": "SITE RUN 011",
+      "title": "FOLDLINE — Pack for the in-between",
+      "url": "https://foldline-travel-system.ryanwei0815.chatgpt.site",
+      "siteIdHash": "67de21224fdd23e954d5cd981adf3d7645eaf823d8b2b5e55cd4f07f7f86df8a",
+      "sourceSnapshotSha256": "0e7877cd4588be7f02f33fcc75e80de058dc0f06f2e42b915eb48acd2dd7d137",
+      "cover": "011.png",
+      "preview": "011.webp",
+      "sha256": "85ddb858c17b7e82adc005fb100a9de2cd5296685b044faac46e452ad1e7cb5d",
+      "previewSha256": "a27f2c036267b04f431965bc55ef2fbe5bf5a291101ed7e26e286b383f61ae79",
+      "status": "published-on-pages-deploy"
+    },
+    {
+      "run": "SITE RUN 012",
+      "title": "CALLSIDE — Everyone on the same page",
+      "url": "https://callside-film-crew.ryanwei0815.chatgpt.site",
+      "siteIdHash": "ba28764b89397e1642be6058147e59e79f4bcbb07090c105ab4a98a11c9016c1",
+      "sourceSnapshotSha256": "c21c8dd1ee2be914fa0306768f9721ec184762108e188553ea0a978d5b1ccba2",
+      "cover": "012.png",
+      "preview": "012.webp",
+      "sha256": "b7ec9d0f2f6093e4d28b560cc1b9531cae4165dc3afe017e59a964894154445a",
+      "previewSha256": "578df851352fb60a479542dbe7b4957a53accf7ce483984e6ab5e5cd1a0bbe13",
+      "status": "published-on-pages-deploy"
+    },
+    {
+      "run": "SITE RUN 013",
+      "title": "AFTERFEEL — Move through it",
+      "url": "https://afterfeel-move-through-it.ryanwei0815.chatgpt.site",
+      "siteIdHash": "4edfcd0913fa98ad27b3c327e464b2ea30847cb042c78e6f201a8c9bc6df2904",
+      "sourceSnapshotSha256": "85e60871823b3f7f2ec1b20b5bff14c2d659134217303042dfd07941614b99a2",
+      "cover": "013.png",
+      "preview": "013.webp",
+      "sha256": "d1859f2616f476a7ce947f12237910f46b2cd73d1a5540128cce3eeb7f7fc782",
+      "previewSha256": "db8dac98e1c463e3c2ea7c3e8f931e1d9e36d5f7df96651193cc36e9b1611d1d",
+      "status": "published-on-pages-deploy"
+    },
+    {
+      "run": "SITE RUN 014",
+      "title": "HEMFORM — A good piece, again",
+      "url": "https://hemform-repair.ryanwei0815.chatgpt.site",
+      "siteIdHash": "c1f585e9e0fdd5775b0faf6673646ab76fda0bd432f1315780e02a8f539bbb43",
+      "sourceSnapshotSha256": "feb496789475b833e2443e71105a2668fd74df6c8b62775fa4fc71f7dbe985c6",
+      "cover": "014.png",
+      "preview": "014.webp",
+      "sha256": "4b04ac9b9428687b9020abdaf462659c5b19f2b38ea56324a3924c7228d45181",
+      "previewSha256": "8a82d6883f1d1700f7cf23814934f91c5d6eace01a08ddb66a5b9e2fefab9cdb",
+      "status": "published-on-pages-deploy"
+    },
+    {
+      "run": "SITE RUN 015",
+      "title": "OPENICE — Find your feet",
+      "url": "https://openice-find-your-feet.ryanwei0815.chatgpt.site",
+      "siteIdHash": "656c9d89f6eb3227cd73721f6f2488345b9ed1c0b5f9015b3e9be2a78fb042f6",
+      "sourceSnapshotSha256": "b6bc03c072b5c94b6fda4f81b230127907300350803c70793cb42f5e23b71804",
+      "cover": "015.png",
+      "preview": "015.webp",
+      "sha256": "9d3686d3369aea325fe9bd1ae39ff13fa232a28a210e5e77cfbc544d2bf596e3",
+      "previewSha256": "f66d323fc0f500d49edf90a8c9e560b9e22bed2d6614ecf34ad3249e87bda768",
+      "status": "published-on-pages-deploy"
+    },
+    {
+      "run": "SITE RUN 016",
+      "title": "SIDE CROP — Good fruit. Odd shapes.",
+      "url": "https://side-crop-orchard-1129.ryanwei0815.chatgpt.site",
+      "siteIdHash": "2a5a38973099aab598626996099d7164a2220fbc0e0b606e6a83d600c4c177bc",
+      "sourceSnapshotSha256": "e576a08ad85b58c8f1476dabc339901fb2f00b279979405100472b1aece29c2e",
+      "cover": "016.png",
+      "preview": "016.webp",
+      "sha256": "5088d1a018ccff6c5a0029121e3522844c76d93582a0eab5e45fc7f2abe4076b",
+      "previewSha256": "8760496f863be1177160577b69bb9465044e3a3272cbbb01ccec50e20077c4f6",
+      "status": "published-on-pages-deploy"
+    },
+    {
+      "run": "SITE RUN 017",
+      "title": "AFTERIMAGE · Gentle Monster Sunglasses Concept",
+      "url": "https://gm-afterimage.ryanwei0815.chatgpt.site",
+      "siteIdHash": "914736978ea405e02c8eda00b69335a7063732e8c57edc8130e152c9849ddbe4",
+      "sourceSnapshotSha256": "0d7fc128d4c72ec048fd68b43b3a5494ebd9f20b364dc6d0bb5e3e75cb63e3d9",
+      "cover": "017.png",
+      "preview": "017.webp",
+      "sha256": "f6a5f3bf9eb00f5f17dfd06ebef830d82b768c5289dcc17d9f664402ba749d5b",
+      "previewSha256": "bd9b97fd30df56cf61404a7ea12e5852e122e46dd6b204ecba9fe76eee33d03f",
+      "status": "published-on-pages-deploy"
     }
   ]
 }

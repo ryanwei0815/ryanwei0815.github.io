@@ -42,7 +42,9 @@
       "preview": "004.webp",
       "sha256": "c7737c1057f259725dd12c59fd209a36793cc6c156ada8d8acbe3c59cfc5a25e",
       "previewSha256": "99e09ee7df277bbf43dd9eeab1f58247a048740aa8015aae4a4229d75483823a",
-      "status": "published-on-pages-deploy"
+      "status": "published-on-pages-deploy",
+      "title": "FIELDNOTE — A shared identity for independent growers",
+      "url": "https://fieldnote-brand-study.ryanwei0815.chatgpt.site"
     },
     {
       "run": "SITE RUN 005",
@@ -52,7 +54,9 @@
       "preview": "005.webp",
       "sha256": "e66e904b70f56dffd32842aa54ec41a0918456643003081c2b09f712ddd737f1",
       "previewSha256": "2d49a45ea1df80e35b9da5ee04d2327f8d40872c48ecf3e0d7b6ebeaef51d012",
-      "status": "published-on-pages-deploy"
+      "status": "published-on-pages-deploy",
+      "title": "SETDAY — Strength, one set at a time",
+      "url": "https://setday-fitness-studio.ryanwei0815.chatgpt.site"
     },
     {
       "run": "SITE RUN 006",
@@ -62,7 +66,9 @@
       "preview": "006.webp",
       "sha256": "9d5b376a8b5f34f632c1b5d8dfe6416942d349389a44a1aa8fb0f25bee4336f7",
       "previewSha256": "869ddf4c44e3a913df4e0a52fbc07ea5e2c3182fc7504a9df69e3beba34a0ce7",
-      "status": "published-on-pages-deploy"
+      "status": "published-on-pages-deploy",
+      "title": "NEXT — From options to action",
+      "url": "https://next-decision-studio-1108.ryanwei0815.chatgpt.site"
     },
     {
       "run": "SITE RUN 007",
@@ -194,6 +200,42 @@
       "preview": "017.webp",
       "sha256": "f6a5f3bf9eb00f5f17dfd06ebef830d82b768c5289dcc17d9f664402ba749d5b",
       "previewSha256": "bd9b97fd30df56cf61404a7ea12e5852e122e46dd6b204ecba9fe76eee33d03f",
+      "status": "published-on-pages-deploy"
+    },
+    {
+      "run": "SITE RUN 018",
+      "title": "SIDE B — Find your frequency",
+      "url": "https://sideb-music-studio.ryanwei0815.chatgpt.site",
+      "siteIdHash": "9ac99c945d3d9bb57e7fbb16592fbc89559bcaa2df298bd53f8001aae0261c05",
+      "sourceSnapshotSha256": "b2b06683b18af393fe0cadf0476bdf2bf26b1b401f288f3d06eb549a81685828",
+      "cover": "018.png",
+      "preview": "018.webp",
+      "sha256": "822e7569fef390244c2e39c7da008405bc2133c4a0bf89cdf50dd622e0e55a43",
+      "previewSha256": "de193072f350ae9b02fb0e9fe3e1acaaee63559884c501446a2bccebad8284c8",
+      "status": "published-on-pages-deploy"
+    },
+    {
+      "run": "SITE RUN 019",
+      "title": "CADEN — Find your people. Keep your pace.",
+      "url": "https://caden-city-cycling.ryanwei0815.chatgpt.site",
+      "siteIdHash": "cb7a2fa353576818a6a2ebb604b42606c802e5f27490dd1912a54077d8ca89c4",
+      "sourceSnapshotSha256": "842662c9ed3555d9ebad95097b4c94d1a66541270a94205775eaef97ab1d0038",
+      "cover": "019.png",
+      "preview": "019.webp",
+      "sha256": "5ff418ebcb1187de4410ef30ec22f97f1d06d13aec6c7d5d45b046b171a63fc4",
+      "previewSha256": "c642aa113605c6df8136f8cb963e87e8bff82e23bbde2f38b30b0b8a2265db35",
+      "status": "published-on-pages-deploy"
+    },
+    {
+      "run": "SITE RUN 020",
+      "title": "Alo — In your element",
+      "url": "https://alo-in-your-element-concept.ryanwei0815.chatgpt.site",
+      "siteIdHash": "a1f4897ec78cd39f936c182675b489bfd62cb08f5345b56844f886bf5047e943",
+      "sourceSnapshotSha256": "d78539f51e74fd98ac3caeb1023bc6a11dda7dfe858fdd4c3f09d804481e9bd7",
+      "cover": "020.png",
+      "preview": "020.webp",
+      "sha256": "552f69987a251f8fd73f5cc17172ad3e5bc6e7be3494f22951409653c7e8a980",
+      "previewSha256": "a54fc43613af8fc8ff3a8de677cf2e930d97172456b307555f6208d548249ed0",
       "status": "published-on-pages-deploy"
     }
   ]

@@ -10,7 +10,8 @@
       "cover": "001.png",
       "preview": "001.webp",
       "sha256": "94a1f7962efbd0fc625d0e6f6b27e3cefc0713ba028e03fd269654d288fb8076",
-      "status": "published-on-pages-deploy"
+      "status": "hidden-excluded-project",
+      "permissionCheckedAt": "2026-12-16"
     },
     {
       "run": "SITE RUN 002",
@@ -21,7 +22,8 @@
       "cover": "002.png",
       "preview": "002.webp",
       "sha256": "a1ea789c2074b3e6b7c8be89fda62d27a1bbaf76e34d2385b9fc3be15032d138",
-      "status": "published-on-pages-deploy"
+      "status": "hidden-provenance-unverified",
+      "permissionCheckedAt": "2026-12-16"
     },
     {
       "run": "SITE RUN 003",
@@ -32,7 +34,8 @@
       "cover": "003.png",
       "preview": "003.webp",
       "sha256": "3b8bf493128791032532a3f2adfd7e78a6bf8116c5913e02c50a41815e71a165",
-      "status": "published-on-pages-deploy"
+      "status": "hidden-provenance-unverified",
+      "permissionCheckedAt": "2026-12-16"
     },
     {
       "run": "SITE RUN 004",
@@ -42,9 +45,10 @@
       "preview": "004.webp",
       "sha256": "c7737c1057f259725dd12c59fd209a36793cc6c156ada8d8acbe3c59cfc5a25e",
       "previewSha256": "99e09ee7df277bbf43dd9eeab1f58247a048740aa8015aae4a4229d75483823a",
-      "status": "published-on-pages-deploy",
+      "status": "hidden-provenance-unverified",
       "title": "FIELDNOTE — A shared identity for independent growers",
-      "url": "https://fieldnote-brand-study.ryanwei0815.chatgpt.site"
+      "url": "https://fieldnote-brand-study.ryanwei0815.chatgpt.site",
+      "permissionCheckedAt": "2026-12-16"
     },
     {
       "run": "SITE RUN 005",
@@ -54,9 +58,15 @@
       "preview": "005.webp",
       "sha256": "e66e904b70f56dffd32842aa54ec41a0918456643003081c2b09f712ddd737f1",
       "previewSha256": "2d49a45ea1df80e35b9da5ee04d2327f8d40872c48ecf3e0d7b6ebeaef51d012",
-      "status": "published-on-pages-deploy",
+      "status": "active",
       "title": "SETDAY — Strength, one set at a time",
-      "url": "https://setday-fitness-studio.ryanwei0815.chatgpt.site"
+      "url": "https://setday-fitness-studio.ryanwei0815.chatgpt.site",
+      "provenance": {
+        "type": "source-file",
+        "reference": "build-v3.py",
+        "evidence": "BEHANCE STUDIO / PROJECT 002"
+      },
+      "permissionCheckedAt": "2026-12-16"
     },
     {
       "run": "SITE RUN 006",
@@ -66,9 +76,10 @@
       "preview": "006.webp",
       "sha256": "9d5b376a8b5f34f632c1b5d8dfe6416942d349389a44a1aa8fb0f25bee4336f7",
       "previewSha256": "869ddf4c44e3a913df4e0a52fbc07ea5e2c3182fc7504a9df69e3beba34a0ce7",
-      "status": "published-on-pages-deploy",
+      "status": "hidden-provenance-unverified",
       "title": "NEXT — From options to action",
-      "url": "https://next-decision-studio-1108.ryanwei0815.chatgpt.site"
+      "url": "https://next-decision-studio-1108.ryanwei0815.chatgpt.site",
+      "permissionCheckedAt": "2026-12-16"
     },
     {
       "run": "SITE RUN 007",
@@ -80,7 +91,13 @@
       "preview": "007.webp",
       "sha256": "7151b4d727854173717562d97899869bd9e2b9b1a1bb689411bfeee2d667837c",
       "previewSha256": "c714eb2f925411e694a571745408deaa7e3ac5e7d676e6c7fb5bab84d31615af",
-      "status": "published-on-pages-deploy"
+      "status": "active",
+      "provenance": {
+        "type": "manifest",
+        "reference": "manifest.json",
+        "evidence": "Case Factory v5.7"
+      },
+      "permissionCheckedAt": "2026-12-16"
     },
     {
       "run": "SITE RUN 008",
@@ -92,7 +109,13 @@
       "preview": "008.webp",
       "sha256": "cc558e93f4d2c5dc14fe8e1e8ce1af2b78b3fca4312446de513e3d7b2c884fab",
       "previewSha256": "1118d15fcaafa942efac7754bb97d6cdcce8c7e3d28239ac42ad067af3ed6355",
-      "status": "published-on-pages-deploy"
+      "status": "active",
+      "provenance": {
+        "type": "manifest",
+        "reference": "dist/manifest.json",
+        "evidence": "Case Factory / behance-studio"
+      },
+      "permissionCheckedAt": "2026-12-16"
     },
     {
       "run": "SITE RUN 009",
@@ -104,7 +127,8 @@
       "preview": "009.webp",
       "sha256": "ebe635029c592e72b8c5559430852d78460c1729352805e9f31665e5d5c4fbc0",
       "previewSha256": "4ec12d37593d2da0389ce32dbbd74e4d644d246ab443f14942399536bc67d1cf",
-      "status": "published-on-pages-deploy"
+      "status": "hidden-provenance-unverified",
+      "permissionCheckedAt": "2026-12-16"
     },
     {
       "run": "SITE RUN 010",
@@ -116,7 +140,8 @@
       "preview": "010.webp",
       "sha256": "867b7cac2d5aba6904470416734ea31ad31bc1bc66be8c220bd911489c45dee1",
       "previewSha256": "d4ca66477e4805e67a17587ae565d1966bbd5adfb8db236a900ca0369320bf90",
-      "status": "published-on-pages-deploy"
+      "status": "hidden-provenance-unverified",
+      "permissionCheckedAt": "2026-12-16"
     },
     {
       "run": "SITE RUN 011",
@@ -128,7 +153,8 @@
       "preview": "011.webp",
       "sha256": "85ddb858c17b7e82adc005fb100a9de2cd5296685b044faac46e452ad1e7cb5d",
       "previewSha256": "a27f2c036267b04f431965bc55ef2fbe5bf5a291101ed7e26e286b383f61ae79",
-      "status": "published-on-pages-deploy"
+      "status": "hidden-provenance-unverified",
+      "permissionCheckedAt": "2026-12-16"
     },
     {
       "run": "SITE RUN 012",
@@ -140,7 +166,13 @@
       "preview": "012.webp",
       "sha256": "b7ec9d0f2f6093e4d28b560cc1b9531cae4165dc3afe017e59a964894154445a",
       "previewSha256": "578df851352fb60a479542dbe7b4957a53accf7ce483984e6ab5e5cd1a0bbe13",
-      "status": "published-on-pages-deploy"
+      "status": "active",
+      "provenance": {
+        "type": "manifest",
+        "reference": "project-manifest.json",
+        "evidence": "Case Factory v5.5.2"
+      },
+      "permissionCheckedAt": "2026-12-16"
     },
     {
       "run": "SITE RUN 013",
@@ -152,7 +184,13 @@
       "preview": "013.webp",
       "sha256": "ecce533fac532da9f1bf304ae831c8624e508758c75f61d87efd5ed766989828",
       "previewSha256": "6fd258e8f392221b66d2b65df7c2bd534420832850459468fdef8385bdfe8034",
-      "status": "published-on-pages-deploy"
+      "status": "active",
+      "provenance": {
+        "type": "source-file",
+        "reference": "build.py",
+        "evidence": "Case Factory footer"
+      },
+      "permissionCheckedAt": "2026-12-16"
     },
     {
       "run": "SITE RUN 014",
@@ -164,7 +202,13 @@
       "preview": "014.webp",
       "sha256": "4b04ac9b9428687b9020abdaf462659c5b19f2b38ea56324a3924c7228d45181",
       "previewSha256": "8a82d6883f1d1700f7cf23814934f91c5d6eace01a08ddb66a5b9e2fefab9cdb",
-      "status": "published-on-pages-deploy"
+      "status": "active",
+      "provenance": {
+        "type": "manifest",
+        "reference": "project-manifest.json",
+        "evidence": "Case Factory v5.5"
+      },
+      "permissionCheckedAt": "2026-12-16"
     },
     {
       "run": "SITE RUN 015",
@@ -176,7 +220,8 @@
       "preview": "015.webp",
       "sha256": "9d3686d3369aea325fe9bd1ae39ff13fa232a28a210e5e77cfbc544d2bf596e3",
       "previewSha256": "f66d323fc0f500d49edf90a8c9e560b9e22bed2d6614ecf34ad3249e87bda768",
-      "status": "published-on-pages-deploy"
+      "status": "hidden-provenance-unverified",
+      "permissionCheckedAt": "2026-12-16"
     },
     {
       "run": "SITE RUN 016",
@@ -188,7 +233,13 @@
       "preview": "016.webp",
       "sha256": "5088d1a018ccff6c5a0029121e3522844c76d93582a0eab5e45fc7f2abe4076b",
       "previewSha256": "8760496f863be1177160577b69bb9465044e3a3272cbbb01ccec50e20077c4f6",
-      "status": "published-on-pages-deploy"
+      "status": "active",
+      "provenance": {
+        "type": "manifest",
+        "reference": "manifest.md",
+        "evidence": "Case Factory v5.4"
+      },
+      "permissionCheckedAt": "2026-12-16"
     },
     {
       "run": "SITE RUN 017",
@@ -200,7 +251,13 @@
       "preview": "017.webp",
       "sha256": "f6a5f3bf9eb00f5f17dfd06ebef830d82b768c5289dcc17d9f664402ba749d5b",
       "previewSha256": "bd9b97fd30df56cf61404a7ea12e5852e122e46dd6b204ecba9fe76eee33d03f",
-      "status": "published-on-pages-deploy"
+      "status": "active",
+      "provenance": {
+        "type": "manifest",
+        "reference": "manifest.json",
+        "evidence": "Case Factory v5.3"
+      },
+      "permissionCheckedAt": "2026-12-16"
     },
     {
       "run": "SITE RUN 018",
@@ -212,7 +269,8 @@
       "preview": "018.webp",
       "sha256": "822e7569fef390244c2e39c7da008405bc2133c4a0bf89cdf50dd622e0e55a43",
       "previewSha256": "de193072f350ae9b02fb0e9fe3e1acaaee63559884c501446a2bccebad8284c8",
-      "status": "published-on-pages-deploy"
+      "status": "hidden-provenance-unverified",
+      "permissionCheckedAt": "2026-12-16"
     },
     {
       "run": "SITE RUN 019",
@@ -224,7 +282,8 @@
       "preview": "019.webp",
       "sha256": "5ff418ebcb1187de4410ef30ec22f97f1d06d13aec6c7d5d45b046b171a63fc4",
       "previewSha256": "c642aa113605c6df8136f8cb963e87e8bff82e23bbde2f38b30b0b8a2265db35",
-      "status": "published-on-pages-deploy"
+      "status": "hidden-provenance-unverified",
+      "permissionCheckedAt": "2026-12-16"
     },
     {
       "run": "SITE RUN 020",
@@ -236,7 +295,69 @@
       "preview": "020.webp",
       "sha256": "552f69987a251f8fd73f5cc17172ad3e5bc6e7be3494f22951409653c7e8a980",
       "previewSha256": "a54fc43613af8fc8ff3a8de677cf2e930d97172456b307555f6208d548249ed0",
-      "status": "published-on-pages-deploy"
+      "status": "active",
+      "provenance": {
+        "type": "generation-conversation",
+        "reference": "2026-11-14",
+        "evidence": "Explicit Behance Studio Alo redesign request"
+      },
+      "permissionCheckedAt": "2026-12-16"
+    },
+    {
+      "run": "SITE RUN 021",
+      "title": "DeepSeek — Keep the thread",
+      "url": "https://deepseek-keep-the-thread-concept.ryanwei0815.chatgpt.site",
+      "siteIdHash": "79c9ea57e6a5744a40318fcd3f1645400b03dd9fd261ff8e1ae964e894520c15",
+      "sourceSnapshotSha256": "d9a265a8da4c88bd87241568d517e60953c29c8378b0671246f3c38d8e0d0bd9",
+      "cover": "021.png",
+      "preview": "021.webp",
+      "sha256": "f4d939221d538fed26cc92577b521bed16ff5f26715efbb53c20d18e4a1f2c3e",
+      "previewSha256": "1a0bc0618f368f890e6e37b7434952353c595e2c6788aa12c9a5a0e3bbe40e78",
+      "status": "active",
+      "permissionCheckedAt": "2026-12-16",
+      "provenance": {
+        "type": "generation-conversation",
+        "date": "2026-11-14",
+        "evidence": "Behance Studio DeepSeek generation instruction and Keep the thread delivery at 09:01:08Z"
+      }
+    },
+    {
+      "run": "SITE RUN 022",
+      "title": "LAP — Find your water",
+      "url": "https://lap-find-your-water.ryanwei0815.chatgpt.site",
+      "siteIdHash": "98e792b2d5a5453e1dc7c035d9130011db949aa3a1bc9cf55f517dd5e8f2cdb9",
+      "sourceSnapshotSha256": "de5ee3b0236312da6c5d9664547bd7c624f27d96150f038363c6047b63be539f",
+      "cover": "022.png",
+      "preview": "022.webp",
+      "sha256": "0c9bba09e54044f29f8378aee00697c22fd2afd32ba75f224e8ff5cef436f712",
+      "previewSha256": "2a9a9b39466c7285c1116d7aa0a09cdbe09f23e3d396417f16f7caa0575b091f",
+      "status": "active",
+      "permissionCheckedAt": "2026-12-16",
+      "provenance": {
+        "type": "source-manifest",
+        "reference": "project-manifest.json",
+        "field": "skill",
+        "evidence": "Behance Studio v4.8"
+      }
+    },
+    {
+      "run": "SITE RUN 023",
+      "title": "KILN — Make something stay",
+      "url": "https://kiln-make-something-stay.ryanwei0815.chatgpt.site",
+      "siteIdHash": "d41c1f8f94b9ed404259bf48be1e6618068959054e1448ce8cc6125d0779963d",
+      "sourceSnapshotSha256": "d48b7d74fcec97357e31cf2b6b96481e3c4422c99d8cb83e3ac35cabc80de9ab",
+      "cover": "023.png",
+      "preview": "023.webp",
+      "sha256": "00fdf1a93ad389a28db6b9801b54c87d6b12de9a5442cdd3582a7da92489f369",
+      "previewSha256": "4e95bc154d5b0fa3364dc6bfb719710e962703a71f53bc2603945289c92d097e",
+      "status": "active",
+      "permissionCheckedAt": "2026-12-16",
+      "provenance": {
+        "type": "source-manifest",
+        "reference": "project-manifest.json",
+        "field": "skill",
+        "evidence": "Behance Studio4.8"
+      }
     }
   ]
 }

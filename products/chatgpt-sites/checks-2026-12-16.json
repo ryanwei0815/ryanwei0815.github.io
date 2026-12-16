@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-16",
+  "scope": "ChatGPT Sites historical covers",
+  "skill": "Case Factory v6.6.0 / Universal Cover",
+  "newRuns": [
+    "SITE RUN 021",
+    "SITE RUN 022",
+    "SITE RUN 023"
+  ],
+  "activeCards": 12,
+  "hiddenExcluded": 1,
+  "hiddenProvenanceUnverified": 10,
+  "sourceSiteEdits": 0,
+  "checks": {
+    "siteIdHashMatchedRecords": 20,
+    "publicAccessMatchedAllActive": true,
+    "anonymousPages": "HTTP 200 with expected case-study content and no sign-in redirect",
+    "linkAssertions": "12 unique articles; exact public current_live_url HTTPS href; image and original title in same _blank noopener anchor; separate PNG download anchor",
+    "widths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "horizontalOverflow": 0,
+    "titleSize": "18px",
+    "allPreviewsLoaded": true,
+    "coverDimensions": [
+      3200,
+      2400
+    ],
+    "colorSpace": "sRGB",
+    "grid": {
+      "tile": 776,
+      "gap": 12,
+      "x": 424,
+      "y": 24
+    },
+    "thumbnailReviews": [
+      [
+        400,
+        300
+      ],
+      [
+        202,
+        158
+      ]
+    ],
+    "cropRatios": [
+      "4:3",
+      "808:632"
+    ],
+    "imageHashValidation": "All 12 active covers and previews checked where prior hashes available"
+  },
+  "directions": {
+    "021": "Original continuous thread paths connect architectural wayfinding, publication and open-ended editorial copy; Arial wordmark and original palette retained.",
+    "022": "Original capped lane terminals and oblique DejaVu LAP lettering connect pace, route and poolside applications.",
+    "023": "Original notched wheel stamp connects hand-shaped pottery with warm studio scenes and assertive yellow/aubergine type."
+  }
+}

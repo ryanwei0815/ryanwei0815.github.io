@@ -39,6 +39,12 @@ html.lang-zh .row-h h2{font-weight:700;font-size:clamp(28px,3.4vw,42px)}
 .track::after{content:"";flex:0 0 1px}
 .tile{flex:0 0 auto;scroll-snap-align:start;text-decoration:none;color:inherit;width:min(78vw,380px)}
 .tile.phone{width:min(40vw,190px)}
+.tile.dev{width:min(44vw,201px)}
+.tile.dev .im{aspect-ratio:600/1227;background:none;border-radius:0;overflow:visible}
+.tile.dev img{object-fit:contain}
+.tile.dash{width:min(86vw,540px)}
+.tile.dash .im{aspect-ratio:8/5;border-radius:16px}
+.tile.dev:hover img,.tile.dash:hover img{transform:none}
 .tile .im{position:relative;border-radius:10px;overflow:hidden;background:var(--bg-2);aspect-ratio:4/3}
 .tile.phone .im{aspect-ratio:520/1131;border-radius:18px;border:3px solid #111}
 .tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
@@ -49,10 +55,13 @@ html.lang-zh .row-h h2{font-weight:700;font-size:clamp(28px,3.4vw,42px)}
 /* when one filter is on, the row opens into a grid */
 .rows.focus .track{flex-wrap:wrap;overflow:visible;scroll-snap-type:none;padding-left:var(--edge);padding-right:var(--edge)}
 .rows.focus .tile{width:calc(50% - 8px)}
-.rows.focus .tile.phone{width:calc(33.333% - 11px)}
+.rows.focus .tile.phone,.rows.focus .tile.dev{width:calc(33.333% - 11px)}
+.rows.focus .tile.dash{width:100%}
 @media (min-width:900px){
   .rows.focus .tile{width:calc(33.333% - 11px)}
   .rows.focus .tile.phone{width:calc(16.666% - 14px)}
+  .rows.focus .tile.dev{width:calc(14.285% - 14px)}
+  .rows.focus .tile.dash{width:calc(50% - 8px)}
 }
 
 /* proof: same brief, with and without */

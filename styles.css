@@ -155,10 +155,15 @@ td:last-child{font-family:var(--mono);font-size:14px;white-space:nowrap}
 .closing h2{font-size:clamp(34px,5vw,56px);font-weight:400;line-height:1.05;max-width:16em}
 
 /* Footer */
-.ftr{border-top:1px solid var(--hairline);padding-block:40px}
-.ftr-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;font-size:13px;color:var(--faint)}
+.ftr{border-top:1px solid var(--hairline);padding-block:48px 40px}
+.ftr-in{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:32px 24px;font-size:13px;color:var(--faint)}
 .ftr-brand p{max-width:36ch}
-.ftr ul{list-style:none;margin:0;padding:0;columns:2;column-gap:24px}.ftr li{margin-bottom:8px}.ftr li a{text-decoration:none;color:var(--muted)}.ftr li a:hover{color:var(--fg)}
+.ftr-mail{margin-top:16px;line-height:1.7}
+.ftr-mail a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--hairline);overflow-wrap:anywhere}
+.ftr-mail a:hover{border-color:var(--fg)}
+.ftr-social{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:16px}
+.ftr-col h2{margin:0 0 12px;font-size:13px;font-weight:500;color:var(--fg)}
+.ftr ul{list-style:none;margin:0;padding:0}.ftr li{margin-bottom:8px}.ftr li a{text-decoration:none;color:var(--muted)}.ftr li a:hover{color:var(--fg)}
 .ftr-note{grid-column:1/-1;border-top:1px solid var(--hairline);padding-top:20px}
 
 /* Product page */
@@ -371,7 +376,7 @@ pre .c{color:var(--faint)}
   .facts{grid-template-columns:minmax(0,1fr)}
   .about-g{grid-template-columns:minmax(0,1fr)}
   .price .l,.price .r{padding:28px}.amt .big{font-size:76px}
-  .ftr-in{grid-template-columns:minmax(0,1fr)}
+  .ftr-in{grid-template-columns:repeat(2,minmax(0,1fr))}.ftr-brand{grid-column:1/-1}
   .nav{display:none;position:absolute;left:0;right:0;top:60px;flex-direction:column;gap:0;background:var(--canvas);border-bottom:1px solid var(--hairline);padding:8px max(20px,env(safe-area-inset-left,0px)) 16px max(20px,env(safe-area-inset-right,0px));margin-left:0}
   .nav.open{display:flex}.nav a{padding:12px 0;font-size:16px;border-top:1px solid var(--hairline)}
   .menu-btn{display:inline-block}.hdr-tools{margin-left:auto}

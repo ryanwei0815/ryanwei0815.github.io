@@ -198,3 +198,6 @@ html.lang-zh .foot .note{font-family:var(--sans);font-size:17px;font-weight:500}
 /* preview ribbon */
 .ribbon{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:70;background:var(--ink);color:var(--paper);font-size:12px;padding:7px 14px;border-radius:999px;white-space:nowrap}
 .ribbon a{color:#9fb0ff}
+
+.foot .mail{margin-top:18px;font-size:13px;line-height:1.7;color:var(--ink-3)}
+.foot .mail a{display:inline;padding:0;color:var(--ink);border-bottom:1px solid var(--line);overflow-wrap:anywhere}

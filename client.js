@@ -25,7 +25,13 @@
   var lb = document.getElementById('lang');
   if (lb) lb.addEventListener('click', function () { setLang(root.classList.contains('lang-zh') ? 'en' : 'zh'); });
 
-  /* Single dark theme by design; no theme switch. */
+  /* Theme: follows the system until the visitor picks one with the header toggle */
+  var tb = document.getElementById('theme'), mq = window.matchMedia ? matchMedia('(prefers-color-scheme: light)') : null;
+  function curTheme() { return root.getAttribute('data-theme') || (mq && mq.matches ? 'light' : 'dark'); }
+  if (tb) tb.addEventListener('click', function () {
+    var t = curTheme() === 'light' ? 'dark' : 'light';
+    root.setAttribute('data-theme', t); store.set('rs-theme', t);
+  });
 
   /* Mobile menu */
   var mb = document.getElementById('menu'), nav = document.getElementById('nav');

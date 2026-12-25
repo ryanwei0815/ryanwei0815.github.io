@@ -19,6 +19,9 @@ COLUMNS = [
    ('learn.html', bi('Learn', '学习')),
    ('freebies.html', bi('Freebies', '免费资源')),
    ('about.html', bi('About', '关于'))]),
+ (bi('Ryan', 'Ryan'), [
+   ('portfolio/', bi('Portfolio', '作品集')),
+   ('resume.html', bi('Résumé', '简历'))] + [(u, l) for l, u in SOCIAL if u and l in ('Behance', 'Dribbble')]),
  (bi('Help', '帮助'), [
    ('learn/install-a-skill.html', bi('Install a skill', '安装技能')),
    ('license.html', bi('License &amp; privacy', '授权与隐私')),
@@ -29,7 +32,7 @@ def footer(prefix):
     def a(u, t):
         ext = ' target="_blank" rel="noopener"' if u.startswith('http') else ''
         return f'<li><a href="{href(u)}"{ext}>{t}</a></li>'
-    soc = ''.join(f'<li><a href="{u}" target="_blank" rel="noopener me">{l}</a></li>' for l, u in SOCIAL if u)
+    soc = ''.join(f'<li><a href="{u}" target="_blank" rel="noopener me">{l}</a></li>' for l, u in SOCIAL if u and l not in ('Behance', 'Dribbble'))
     out = ['<footer class="ftr"><div class="wrap ftr-in">',
       '<div class="ftr-brand"><p>' + bi('Ryan’s Studio. Digital products made by a designer, for designers and makers.', 'Ryan’s Studio。设计师做的数字产品，给设计师和创作者用。') + '</p>',
       f'<p class="ftr-mail">{bi("Questions or custom work", "咨询或定制合作")}<br/><a href="mailto:{EMAIL}">{EMAIL}</a></p>',

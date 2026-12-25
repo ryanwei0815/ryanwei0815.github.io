@@ -175,7 +175,7 @@ td:last-child{font-family:var(--mono);font-size:14px;white-space:nowrap}
 
 /* Footer */
 .ftr{border-top:1px solid var(--hairline);padding-block:48px 40px}
-.ftr-in{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:32px 24px;font-size:13px;color:var(--faint)}
+.ftr-in{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(4,minmax(0,1fr));gap:32px 24px;font-size:13px;color:var(--faint)}
 .ftr-brand p{max-width:36ch}
 .ftr-mail{margin-top:16px;line-height:1.7}
 .ftr-mail a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--hairline);overflow-wrap:anywhere}

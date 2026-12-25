@@ -4,7 +4,7 @@ Edit EMAIL / SOCIAL / COLUMNS here and rerun: python3 tools/footer.py"""
 import re, glob, os
 EMAIL = '18818081015wy@gmail.com'
 # (label, url). Leave a url empty to hide that account until it exists.
-SOCIAL = [('X', ''), ('小红书 Xiaohongshu', ''), ('Dribbble', ''), ('Behance', '')]
+SOCIAL = [('X', ''), ('小红书 Xiaohongshu', ''), ('Dribbble', 'https://dribbble.com/ryanwei'), ('Behance', 'https://www.behance.net/ryansstudio')]
 def bi(en, zh): return f'<span class="en">{en}</span><span class="zh" lang="zh-CN">{zh}</span>'
 COLUMNS = [
  (bi('Products', '产品'), [

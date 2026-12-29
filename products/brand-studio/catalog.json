@@ -1,0 +1,292 @@
+{
+  "target": 100,
+  "updated": "2026-12-29",
+  "books": [
+    {
+      "id": 1,
+      "name": "Starbucks",
+      "category": "Food & beverage",
+      "categoryZh": "食品饮料",
+      "cover": "assets/001.webp",
+      "featured": true,
+      "featuredRank": 1,
+      "site": "https://starbucks-brand-book-iii.ryanwei0815.chatgpt.site",
+      "access": "public"
+    },
+    {
+      "id": 2,
+      "name": "Target",
+      "category": "Retail",
+      "categoryZh": "零售",
+      "cover": "assets/002.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-02-target-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 3,
+      "name": "UNIQLO",
+      "category": "Fashion & sport",
+      "categoryZh": "时尚运动",
+      "cover": "assets/003.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-03-uniqlo-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 4,
+      "name": "Nike",
+      "category": "Fashion & sport",
+      "categoryZh": "时尚运动",
+      "cover": "assets/004.webp",
+      "featured": true,
+      "featuredRank": 2,
+      "site": "https://bb100-04-nike-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 5,
+      "name": "Lacoste",
+      "category": "Fashion & sport",
+      "categoryZh": "时尚运动",
+      "cover": "assets/005.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-05-lacoste-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 6,
+      "name": "Chanel",
+      "category": "Luxury & beauty",
+      "categoryZh": "奢侈品美妆",
+      "cover": "assets/006.webp",
+      "featured": true,
+      "featuredRank": 5,
+      "site": "https://bb100-06-chanel-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 7,
+      "name": "adidas",
+      "category": "Fashion & sport",
+      "categoryZh": "时尚运动",
+      "cover": "assets/007.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-07-adidas-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 8,
+      "name": "Apple",
+      "category": "Technology",
+      "categoryZh": "科技",
+      "cover": "assets/008.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-08-apple-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 9,
+      "name": "NVIDIA",
+      "category": "Technology",
+      "categoryZh": "科技",
+      "cover": "assets/009.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-09-nvidia-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 10,
+      "name": "Spotify",
+      "category": "Technology",
+      "categoryZh": "科技",
+      "cover": "assets/010.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-10-spotify-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 11,
+      "name": "Amazon",
+      "category": "Retail",
+      "categoryZh": "零售",
+      "cover": "assets/011.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-11-amazon-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 12,
+      "name": "Walmart",
+      "category": "Retail",
+      "categoryZh": "零售",
+      "cover": "assets/012.webp",
+      "featured": true,
+      "featuredRank": 3,
+      "site": "https://bb100-12-walmart-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 13,
+      "name": "Costco",
+      "category": "Retail",
+      "categoryZh": "零售",
+      "cover": "assets/013.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-13-costco-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 14,
+      "name": "IKEA",
+      "category": "Home & lifestyle",
+      "categoryZh": "家居生活",
+      "cover": "assets/014.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-14-ikea-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 15,
+      "name": "MUJI",
+      "category": "Home & lifestyle",
+      "categoryZh": "家居生活",
+      "cover": "assets/015.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-15-muji-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 16,
+      "name": "Sephora",
+      "category": "Luxury & beauty",
+      "categoryZh": "奢侈品美妆",
+      "cover": "assets/016.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-16-sephora-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 17,
+      "name": "Aesop",
+      "category": "Luxury & beauty",
+      "categoryZh": "奢侈品美妆",
+      "cover": "assets/017.webp",
+      "featured": true,
+      "featuredRank": 4,
+      "site": "https://bb100-17-aesop-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 18,
+      "name": "The Home Depot",
+      "category": "Home & lifestyle",
+      "categoryZh": "家居生活",
+      "cover": "assets/018.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-18-the-home-depot-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 19,
+      "name": "Whole Foods Market",
+      "category": "Retail",
+      "categoryZh": "零售",
+      "cover": "assets/019.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-19-whole-foods-market-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 20,
+      "name": "Trader Joe’s",
+      "category": "Retail",
+      "categoryZh": "零售",
+      "cover": "assets/020.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-20-trader-joes-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 21,
+      "name": "7-Eleven",
+      "category": "Retail",
+      "categoryZh": "零售",
+      "cover": "assets/021.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-21-7-eleven-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 22,
+      "name": "Alibaba",
+      "category": "Technology",
+      "categoryZh": "科技",
+      "cover": "assets/022.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-22-alibaba-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 23,
+      "name": "McDonald’s",
+      "category": "Food & beverage",
+      "categoryZh": "食品饮料",
+      "cover": "assets/023.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-23-mcdonalds-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 24,
+      "name": "KFC",
+      "category": "Food & beverage",
+      "categoryZh": "食品饮料",
+      "cover": "assets/024.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-24-kfc-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 25,
+      "name": "Coca-Cola",
+      "category": "Food & beverage",
+      "categoryZh": "食品饮料",
+      "cover": "assets/025.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-25-coca-cola-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
+    },
+    {
+      "id": 26,
+      "name": "Blue Bottle Coffee",
+      "category": "Food & beverage",
+      "categoryZh": "食品饮料",
+      "cover": "assets/026.webp",
+      "featured": true,
+      "featuredRank": 0,
+      "site": "https://blue-bottle-coffee-modern-craft-study.ryanwei0815.chatgpt.site",
+      "access": "private"
+    }
+  ]
+}

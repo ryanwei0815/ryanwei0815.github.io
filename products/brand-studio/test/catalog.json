@@ -10,7 +10,8 @@
       "cover": "assets/001.webp",
       "featured": true,
       "featuredRank": 1,
-      "pages": []
+      "site": "https://starbucks-brand-book-iii.ryanwei0815.chatgpt.site",
+      "access": "public"
     },
     {
       "id": 2,
@@ -20,7 +21,8 @@
       "cover": "assets/002.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-02-target-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 3,
@@ -30,7 +32,8 @@
       "cover": "assets/003.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-03-uniqlo-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 4,
@@ -40,7 +43,8 @@
       "cover": "assets/004.webp",
       "featured": true,
       "featuredRank": 2,
-      "pages": []
+      "site": "https://bb100-04-nike-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 5,
@@ -50,7 +54,8 @@
       "cover": "assets/005.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-05-lacoste-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 6,
@@ -60,7 +65,8 @@
       "cover": "assets/006.webp",
       "featured": true,
       "featuredRank": 5,
-      "pages": []
+      "site": "https://bb100-06-chanel-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 7,
@@ -70,7 +76,8 @@
       "cover": "assets/007.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-07-adidas-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 8,
@@ -80,7 +87,8 @@
       "cover": "assets/008.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-08-apple-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 9,
@@ -90,7 +98,8 @@
       "cover": "assets/009.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-09-nvidia-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 10,
@@ -100,7 +109,8 @@
       "cover": "assets/010.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-10-spotify-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 11,
@@ -110,7 +120,8 @@
       "cover": "assets/011.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-11-amazon-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 12,
@@ -120,7 +131,8 @@
       "cover": "assets/012.webp",
       "featured": true,
       "featuredRank": 3,
-      "pages": []
+      "site": "https://bb100-12-walmart-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 13,
@@ -130,7 +142,8 @@
       "cover": "assets/013.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-13-costco-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 14,
@@ -140,7 +153,8 @@
       "cover": "assets/014.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-14-ikea-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 15,
@@ -150,7 +164,8 @@
       "cover": "assets/015.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-15-muji-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 16,
@@ -160,7 +175,8 @@
       "cover": "assets/016.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-16-sephora-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 17,
@@ -170,7 +186,8 @@
       "cover": "assets/017.webp",
       "featured": true,
       "featuredRank": 4,
-      "pages": []
+      "site": "https://bb100-17-aesop-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 18,
@@ -180,7 +197,8 @@
       "cover": "assets/018.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-18-the-home-depot-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 19,
@@ -190,7 +208,8 @@
       "cover": "assets/019.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-19-whole-foods-market-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 20,
@@ -200,7 +219,8 @@
       "cover": "assets/020.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-20-trader-joes-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 21,
@@ -210,7 +230,8 @@
       "cover": "assets/021.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-21-7-eleven-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 22,
@@ -220,7 +241,8 @@
       "cover": "assets/022.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-22-alibaba-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 23,
@@ -230,7 +252,8 @@
       "cover": "assets/023.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-23-mcdonalds-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 24,
@@ -240,7 +263,8 @@
       "cover": "assets/024.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-24-kfc-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 25,
@@ -250,7 +274,8 @@
       "cover": "assets/025.webp",
       "featured": false,
       "featuredRank": null,
-      "pages": []
+      "site": "https://bb100-25-coca-cola-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     },
     {
       "id": 26,
@@ -260,24 +285,8 @@
       "cover": "assets/026.webp",
       "featured": true,
       "featuredRank": 0,
-      "pages": [
-        "assets/026-page-01.webp",
-        "assets/026-page-02.webp",
-        "assets/026-page-03.webp",
-        "assets/026-page-04.webp",
-        "assets/026-page-05.webp",
-        "assets/026-page-06.webp",
-        "assets/026-page-07.webp",
-        "assets/026-page-08.webp",
-        "assets/026-page-09.webp",
-        "assets/026-page-10.webp",
-        "assets/026-page-11.webp",
-        "assets/026-page-12.webp",
-        "assets/026-page-13.webp",
-        "assets/026-page-14.webp",
-        "assets/026-page-15.webp",
-        "assets/026-page-16.webp"
-      ]
+      "site": "https://blue-bottle-coffee-modern-craft-study.ryanwei0815.chatgpt.site",
+      "access": "private"
     }
   ]
 }

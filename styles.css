@@ -455,8 +455,8 @@ html{scroll-padding-top:80px}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 
 /* Long Noon card: always dark, a live ruler from the library */
-.ln-cell{--surface:#0F100E;--fg:#DFE3D8;--muted:#949C8D;--hairline:rgba(223,227,216,.16);background:#0F100E;color:#DFE3D8;box-shadow:inset 0 0 0 1px rgba(223,227,216,.08)}
-.ln-cell h3 a{color:inherit;text-decoration:none}.ln-cell h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+.ln-cell{--surface:#17171A;--fg:#F5F5F7;--muted:#8E8E93;--hairline:#2A2A2E;background:#17171A;color:#F5F5F7}
+.ln-cell h3 a{color:#F5F5F7;text-decoration:none}.ln-cell h3 a:hover{text-decoration:underline;text-underline-offset:4px}
 .ln-mini{margin-top:auto;padding-top:6px;user-select:none;-webkit-user-select:none}
 .ln-mini-d{font:400 12px var(--mono);color:#949C8D;margin:0 0 -6px}
 .ln-mini-r{position:relative;height:100px;overflow:hidden;cursor:grab;touch-action:pan-y;outline:none;-webkit-mask:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent);mask:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent)}

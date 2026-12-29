@@ -1,0 +1,283 @@
+{
+  "target": 100,
+  "updated": "2026-12-29",
+  "books": [
+    {
+      "id": 1,
+      "name": "Starbucks",
+      "category": "Food & beverage",
+      "categoryZh": "食品饮料",
+      "cover": "assets/001.webp",
+      "featured": true,
+      "featuredRank": 1,
+      "pages": []
+    },
+    {
+      "id": 2,
+      "name": "Target",
+      "category": "Retail",
+      "categoryZh": "零售",
+      "cover": "assets/002.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 3,
+      "name": "UNIQLO",
+      "category": "Fashion & sport",
+      "categoryZh": "时尚运动",
+      "cover": "assets/003.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 4,
+      "name": "Nike",
+      "category": "Fashion & sport",
+      "categoryZh": "时尚运动",
+      "cover": "assets/004.webp",
+      "featured": true,
+      "featuredRank": 2,
+      "pages": []
+    },
+    {
+      "id": 5,
+      "name": "Lacoste",
+      "category": "Fashion & sport",
+      "categoryZh": "时尚运动",
+      "cover": "assets/005.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 6,
+      "name": "Chanel",
+      "category": "Luxury & beauty",
+      "categoryZh": "奢侈品美妆",
+      "cover": "assets/006.webp",
+      "featured": true,
+      "featuredRank": 5,
+      "pages": []
+    },
+    {
+      "id": 7,
+      "name": "adidas",
+      "category": "Fashion & sport",
+      "categoryZh": "时尚运动",
+      "cover": "assets/007.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 8,
+      "name": "Apple",
+      "category": "Technology",
+      "categoryZh": "科技",
+      "cover": "assets/008.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 9,
+      "name": "NVIDIA",
+      "category": "Technology",
+      "categoryZh": "科技",
+      "cover": "assets/009.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 10,
+      "name": "Spotify",
+      "category": "Technology",
+      "categoryZh": "科技",
+      "cover": "assets/010.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 11,
+      "name": "Amazon",
+      "category": "Retail",
+      "categoryZh": "零售",
+      "cover": "assets/011.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 12,
+      "name": "Walmart",
+      "category": "Retail",
+      "categoryZh": "零售",
+      "cover": "assets/012.webp",
+      "featured": true,
+      "featuredRank": 3,
+      "pages": []
+    },
+    {
+      "id": 13,
+      "name": "Costco",
+      "category": "Retail",
+      "categoryZh": "零售",
+      "cover": "assets/013.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 14,
+      "name": "IKEA",
+      "category": "Home & lifestyle",
+      "categoryZh": "家居生活",
+      "cover": "assets/014.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 15,
+      "name": "MUJI",
+      "category": "Home & lifestyle",
+      "categoryZh": "家居生活",
+      "cover": "assets/015.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 16,
+      "name": "Sephora",
+      "category": "Luxury & beauty",
+      "categoryZh": "奢侈品美妆",
+      "cover": "assets/016.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 17,
+      "name": "Aesop",
+      "category": "Luxury & beauty",
+      "categoryZh": "奢侈品美妆",
+      "cover": "assets/017.webp",
+      "featured": true,
+      "featuredRank": 4,
+      "pages": []
+    },
+    {
+      "id": 18,
+      "name": "The Home Depot",
+      "category": "Home & lifestyle",
+      "categoryZh": "家居生活",
+      "cover": "assets/018.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 19,
+      "name": "Whole Foods Market",
+      "category": "Retail",
+      "categoryZh": "零售",
+      "cover": "assets/019.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 20,
+      "name": "Trader Joe’s",
+      "category": "Retail",
+      "categoryZh": "零售",
+      "cover": "assets/020.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 21,
+      "name": "7-Eleven",
+      "category": "Retail",
+      "categoryZh": "零售",
+      "cover": "assets/021.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 22,
+      "name": "Alibaba",
+      "category": "Technology",
+      "categoryZh": "科技",
+      "cover": "assets/022.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 23,
+      "name": "McDonald’s",
+      "category": "Food & beverage",
+      "categoryZh": "食品饮料",
+      "cover": "assets/023.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 24,
+      "name": "KFC",
+      "category": "Food & beverage",
+      "categoryZh": "食品饮料",
+      "cover": "assets/024.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 25,
+      "name": "Coca-Cola",
+      "category": "Food & beverage",
+      "categoryZh": "食品饮料",
+      "cover": "assets/025.webp",
+      "featured": false,
+      "featuredRank": null,
+      "pages": []
+    },
+    {
+      "id": 26,
+      "name": "Blue Bottle Coffee",
+      "category": "Food & beverage",
+      "categoryZh": "食品饮料",
+      "cover": "assets/026.webp",
+      "featured": true,
+      "featuredRank": 0,
+      "pages": [
+        "assets/026-page-01.webp",
+        "assets/026-page-02.webp",
+        "assets/026-page-03.webp",
+        "assets/026-page-04.webp",
+        "assets/026-page-05.webp",
+        "assets/026-page-06.webp",
+        "assets/026-page-07.webp",
+        "assets/026-page-08.webp",
+        "assets/026-page-09.webp",
+        "assets/026-page-10.webp",
+        "assets/026-page-11.webp",
+        "assets/026-page-12.webp",
+        "assets/026-page-13.webp",
+        "assets/026-page-14.webp",
+        "assets/026-page-15.webp",
+        "assets/026-page-16.webp"
+      ]
+    }
+  ]
+}

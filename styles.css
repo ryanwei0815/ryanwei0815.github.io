@@ -456,7 +456,10 @@ html{scroll-padding-top:80px}
 
 /* Long Noon card: always dark, a live ruler from the library */
 .ln-cell{--surface:#17171A;--fg:#F5F5F7;--muted:#8E8E93;--hairline:#2A2A2E;background:#17171A;color:#F5F5F7}
-.ln-cell h3 a{color:#F5F5F7;text-decoration:none}.ln-cell h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+.ln-cell{position:relative;transition:background .2s}.ln-cell:hover{background:#1F1F23}
+.ln-cell h3 a{color:#F5F5F7;text-decoration:none}.ln-cell h3 a::after{content:"";position:absolute;inset:0;border-radius:inherit;z-index:1}
+.ln-cell h3 a:focus-visible{outline:none}.ln-cell:has(h3 a:focus-visible){box-shadow:0 0 0 2px #5FD92C}
+.ln-mini-r{z-index:2}.ln-mini-go{position:relative;z-index:2}
 .ln-mini{margin-top:auto;padding-top:6px;user-select:none;-webkit-user-select:none}
 .ln-mini-d{font:400 12px var(--mono);color:#949C8D;margin:0 0 -6px}
 .ln-mini-r{position:relative;height:100px;overflow:hidden;cursor:grab;touch-action:pan-y;outline:none;-webkit-mask:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent);mask:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent)}

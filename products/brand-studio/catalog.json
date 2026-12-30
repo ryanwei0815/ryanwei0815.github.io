@@ -1,6 +1,6 @@
 {
   "target": 100,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "books": [
     {
       "id": 1,
@@ -298,6 +298,17 @@
       "featuredRank": null,
       "site": "https://bb100-27-lego-brand-book.ryanwei0815.chatgpt.site",
       "access": "private"
+    },
+    {
+      "id": 28,
+      "name": "POP MART",
+      "category": "Toys & play",
+      "categoryZh": "玩具与创意",
+      "cover": "assets/028.webp",
+      "site": "https://bb100-28-pop-mart-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private",
+      "featured": false,
+      "featuredRank": null
     }
   ]
 }

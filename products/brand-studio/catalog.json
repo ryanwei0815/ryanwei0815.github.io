@@ -287,6 +287,17 @@
       "featuredRank": 0,
       "site": "https://bb100-26-blue-bottle-short-pull.ryanwei0815.chatgpt.site",
       "access": "private"
+    },
+    {
+      "id": 27,
+      "name": "LEGO",
+      "category": "Toys & play",
+      "categoryZh": "玩具与创意",
+      "cover": "assets/027.webp",
+      "featured": false,
+      "featuredRank": null,
+      "site": "https://bb100-27-lego-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private"
     }
   ]
 }

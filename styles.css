@@ -491,7 +491,7 @@ html{scroll-padding-top:80px}
 .switch>.sw-pane{grid-row:2;grid-column:1;display:flex;flex-direction:column;min-width:0}
 .switch>.sw-pane[hidden]{display:flex!important;visibility:hidden;pointer-events:none}
 .sw-pane>a.sw-stack{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;gap:12px;box-shadow:none;border-radius:0;overflow:visible}
-.sw-stack img{flex:1 1 0;min-height:0;width:100%;height:auto;object-fit:cover;border-radius:var(--r-lg);box-shadow:0 0 0 1px var(--hairline)}
+.sw-stack img{flex:1 1 0;min-height:0;width:100%;height:auto;object-fit:cover;object-position:50% 0;border-radius:var(--r-lg);box-shadow:0 0 0 1px var(--hairline)}
 
 /* Output rows: three equal cards, same height */
 .out-row{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
@@ -501,3 +501,13 @@ html{scroll-padding-top:80px}
 @media (max-width:900px){.out-row{grid-template-columns:minmax(0,1fr)}}
 .out-row .oc-lbl>span:first-child{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .out-row .oc-lbl>.prov{flex:none;white-space:nowrap}
+/* Hero noslop compare on desktop: phone beside the prompt and controls, sized to the window so the whole panel fits the first screen */
+@media (min-width:901px){
+  .switch .nsc{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto 1fr auto;grid-template-areas:"tabs tabs" "stage prompt" "stage ." "stage ctl";column-gap:24px;row-gap:14px;align-items:start}
+  .switch .nsc-tabs{grid-area:tabs}
+  .switch .nsc-prompt{grid-area:prompt;font-size:15px;line-height:1.5;padding-top:34px}
+  .switch .nsc-prompt b{display:block;margin:0 0 8px}
+  .switch .nsc-stage{grid-area:stage}
+  .switch .nsc-col{width:clamp(200px,calc((100vh - 430px) * .46),270px)}
+  .switch .nsc-ctl{grid-area:ctl;flex-direction:column;align-items:flex-start;gap:16px}
+}

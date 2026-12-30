@@ -1,6 +1,6 @@
 {
   "target": 100,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "books": [
     {
       "id": 1,
@@ -271,7 +271,7 @@
       "name": "Coca-Cola",
       "category": "Food & beverage",
       "categoryZh": "食品饮料",
-      "cover": "assets/025.webp",
+      "cover": "assets/025-94ad2ecbe220.webp",
       "featured": false,
       "featuredRank": null,
       "site": "https://bb100-25-coca-cola-brand-book.ryanwei0815.chatgpt.site",

@@ -309,6 +309,17 @@
       "access": "private",
       "featured": false,
       "featuredRank": null
+    },
+    {
+      "id": 29,
+      "name": "Shake Shack",
+      "category": "Food & beverage",
+      "categoryZh": "餐饮与饮品",
+      "cover": "assets/029.webp",
+      "site": "https://bb100-29-shake-shack-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private",
+      "featured": false,
+      "featuredRank": null
     }
   ]
 }

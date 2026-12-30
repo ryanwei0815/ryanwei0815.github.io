@@ -110,3 +110,7 @@ html.lang-zh .bb-library-head h2,html.lang-zh .bb-skill h2{letter-spacing:0;line
   .bb-license{padding:20px}
 }
 @media(max-width:360px){.bb-actions .btn{padding-inline:14px;font-size:14px}.bb-feature-cap{align-items:flex-start}}
+
+/* Keep the Chinese headline's two intended phrases intact at the shared width. */
+html.lang-zh .bb-hero h1{font-size:clamp(30px,4.2vw,48px)}
+@media(max-width:900px){html.lang-zh .bb-hero h1{font-size:clamp(30px,7vw,48px)}}

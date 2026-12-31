@@ -320,6 +320,17 @@
       "access": "private",
       "featured": false,
       "featuredRank": null
+    },
+    {
+      "id": 30,
+      "name": "Dunkin'",
+      "category": "Food & beverage",
+      "categoryZh": "餐饮与饮品",
+      "cover": "assets/030.webp",
+      "site": "https://bb100-30-dunkin-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private",
+      "featured": false,
+      "featuredRank": null
     }
   ]
 }

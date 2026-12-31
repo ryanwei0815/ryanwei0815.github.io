@@ -331,6 +331,17 @@
       "access": "private",
       "featured": false,
       "featuredRank": null
+    },
+    {
+      "id": 31,
+      "name": "Nespresso",
+      "category": "Food & beverage",
+      "categoryZh": "餐饮与饮品",
+      "cover": "assets/031.webp",
+      "site": "https://bb100-31-nespresso-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private",
+      "featured": false,
+      "featuredRank": null
     }
   ]
 }

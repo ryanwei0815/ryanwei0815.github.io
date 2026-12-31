@@ -342,6 +342,17 @@
       "access": "private",
       "featured": false,
       "featuredRank": null
+    },
+    {
+      "id": 32,
+      "name": "Decathlon",
+      "category": "Fashion & sport",
+      "categoryZh": "时尚运动",
+      "cover": "assets/032.webp",
+      "site": "https://bb100-32-decathlon-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private",
+      "featured": false,
+      "featuredRank": null
     }
   ]
 }

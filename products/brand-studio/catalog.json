@@ -375,6 +375,17 @@
       "access": "private",
       "featured": false,
       "featuredRank": null
+    },
+    {
+      "id": 35,
+      "name": "Carrefour",
+      "category": "Retail",
+      "categoryZh": "零售",
+      "cover": "assets/035.webp",
+      "site": "https://bb100-35-carrefour-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private",
+      "featured": false,
+      "featuredRank": null
     }
   ]
 }

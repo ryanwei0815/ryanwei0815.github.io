@@ -364,6 +364,17 @@
       "access": "private",
       "featured": false,
       "featuredRank": null
+    },
+    {
+      "id": 34,
+      "name": "Lowe’s",
+      "category": "Home & lifestyle",
+      "categoryZh": "家居生活",
+      "cover": "assets/034.webp",
+      "site": "https://bb100-34-lowes-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private",
+      "featured": false,
+      "featuredRank": null
     }
   ]
 }

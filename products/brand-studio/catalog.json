@@ -441,6 +441,17 @@
       "access": "private",
       "featured": false,
       "featuredRank": null
+    },
+    {
+      "id": 41,
+      "name": "Zara",
+      "category": "Fashion & sport",
+      "categoryZh": "时尚运动",
+      "cover": "assets/041.webp",
+      "site": "https://bb100-41-zara-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private",
+      "featured": false,
+      "featuredRank": null
     }
   ]
 }

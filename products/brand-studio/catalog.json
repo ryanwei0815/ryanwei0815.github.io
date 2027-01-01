@@ -430,6 +430,17 @@
       "access": "private",
       "featured": false,
       "featuredRank": null
+    },
+    {
+      "id": 40,
+      "name": "Lush",
+      "category": "Luxury & beauty",
+      "categoryZh": "奢侈品美妆",
+      "cover": "assets/040.webp",
+      "site": "https://bb100-40-lush-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private",
+      "featured": false,
+      "featuredRank": null
     }
   ]
 }

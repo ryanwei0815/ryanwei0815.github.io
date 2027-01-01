@@ -1,6 +1,6 @@
 {
   "target": 100,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "books": [
     {
       "id": 1,
@@ -471,6 +471,17 @@
       "categoryZh": "奢侈品美妆",
       "cover": "assets/043.webp",
       "site": "https://bb100-43-gucci-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private",
+      "featured": false,
+      "featuredRank": null
+    },
+    {
+      "id": 44,
+      "name": "Prada",
+      "category": "Luxury & beauty",
+      "categoryZh": "奢侈品美妆",
+      "cover": "assets/044.webp",
+      "site": "https://bb100-44-prada-brand-book.ryanwei0815.chatgpt.site",
       "access": "private",
       "featured": false,
       "featuredRank": null

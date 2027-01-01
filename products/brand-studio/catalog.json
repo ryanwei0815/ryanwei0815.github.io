@@ -452,6 +452,17 @@
       "access": "private",
       "featured": false,
       "featuredRank": null
+    },
+    {
+      "id": 42,
+      "name": "Louis Vuitton",
+      "category": "Luxury & beauty",
+      "categoryZh": "奢侈品美妆",
+      "cover": "assets/042.webp",
+      "site": "https://bb100-42-louis-vuitton-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private",
+      "featured": false,
+      "featuredRank": null
     }
   ]
 }

@@ -408,6 +408,17 @@
       "access": "private",
       "featured": false,
       "featuredRank": null
+    },
+    {
+      "id": 38,
+      "name": "Watsons",
+      "category": "Health & beauty retail",
+      "categoryZh": "健康美妆零售",
+      "cover": "assets/038.webp",
+      "site": "https://bb100-38-watsons-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private",
+      "featured": false,
+      "featuredRank": null
     }
   ]
 }

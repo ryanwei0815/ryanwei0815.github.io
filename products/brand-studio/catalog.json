@@ -463,6 +463,17 @@
       "access": "private",
       "featured": false,
       "featuredRank": null
+    },
+    {
+      "id": 43,
+      "name": "Gucci",
+      "category": "Luxury & beauty",
+      "categoryZh": "奢侈品美妆",
+      "cover": "assets/043.webp",
+      "site": "https://bb100-43-gucci-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private",
+      "featured": false,
+      "featuredRank": null
     }
   ]
 }

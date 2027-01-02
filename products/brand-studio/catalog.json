@@ -518,6 +518,17 @@
       "access": "private",
       "featured": false,
       "featuredRank": null
+    },
+    {
+      "id": 48,
+      "name": "Celine",
+      "category": "Luxury & beauty",
+      "categoryZh": "奢侈品美妆",
+      "cover": "assets/048.webp",
+      "site": "https://bb100-48-celine-brand-book.ryanwei0815.chatgpt.site",
+      "access": "private",
+      "featured": false,
+      "featuredRank": null
     }
   ]
 }
